@@ -55,6 +55,8 @@ Titles that still say `TODO` are labels from the previous site, not final names.
 
 Artwork harvested from the other public repos lives in `images/art/display` (what the page loads) and `images/art/originals` (the files as they were in those repos). Each gallery row’s `meta` names the source path. Peptide product photos, charts, and favicons were not treated as artwork.
 
+Pieces Benotos sent outside GitHub are in `images/art/originals/commissions`. Forty of those are already in the gallery, grouped as Damonks, $BUB, SAMU, PWEG, HOPER, $DERK, Doodles, $MEGUSTA, FRUG, WOJAK 2.0, Duck, Pudgy Penguins, Solana Bull, and Commissions for pieces with no name on the art. Set `"wide": true` on a gallery row when the image is a banner, and `"feature": true` to put it in the hero reel.
+
 ## TODOs still open
 
 - Real titles and years on the gallery pieces in `data/gallery.json`.
@@ -62,7 +64,7 @@ Artwork harvested from the other public repos lives in `images/art/display` (wha
 - **SHADE** links `https://shade-gateway.vercel.app` in its README. Vercel returned `DEPLOYMENT_PAUSED`, so the card has no live button.
 - **UK Peptides** references `ukpeptides-domain.vercel.app`, which returned 404.
 - **Just Buy It Hub** has GitHub Pages turned on, but `https://benotos.github.io/just-buy-it-hub/` returned 404 because the file is not named `index.html`.
-- `pengsol.fun` loads as “$PENG — The Penguin on Solana”, and there is no matching public repo, so it has no card.
+- `pengsol.fun` loads as “$PENG — The Penguin on Solana”. There is no matching public repo, so the card has a live link and no stack.
 - The résumé header says `www.veylor.com`. That host is a German watchmaking house, so it is not linked. The portfolio on the résumé is `veylor.fun`.
 
 Hiring email is benotosben@gmail.com. The résumé file is `resume.pdf`.

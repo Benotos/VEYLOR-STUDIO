@@ -103,10 +103,18 @@
   function renderReel() {
     var root = document.getElementById("reel");
     if (!root) return;
+    var art = state.gallery.filter(function (piece) { return piece.feature && asset(piece.src); }).map(function (piece) {
+      return (
+        "<a class=\"reel-card\" href=\"#gallery\">" +
+          "<img src=\"" + esc(asset(piece.src)) + "\" alt=\"" + esc(piece.alt || piece.title) + "\" width=\"" + Number(piece.width || 640) + "\" height=\"" + Number(piece.height || 400) + "\" loading=\"lazy\" decoding=\"async\">" +
+          "<span>" + esc(piece.title) + "</span>" +
+        "</a>"
+      );
+    }).join("");
     var picks = state.projects.filter(function (project) {
       return project.preview && project.status !== "archived" && (project.featured || safeUrl(project.liveUrl));
     }).slice(0, 12);
-    var cards = picks.map(function (project) {
+    var cards = art + picks.map(function (project) {
       var href = safeUrl(project.liveUrl) || safeUrl(project.repoUrl) || "#projects";
       return (
         "<a class=\"reel-card\" href=\"" + esc(href) + "\"" + (href.indexOf("http") === 0 ? " target=\"_blank\" rel=\"noopener noreferrer\"" : "") + ">" +
@@ -154,7 +162,7 @@
     root.innerHTML = state.gallery.map(function (piece, index) {
       var src = asset(piece.src);
       return (
-        "<button class=\"tile\" type=\"button\" data-art-index=\"" + index + "\" data-group=\"" + esc(piece.group || "Studio") + "\">" +
+        "<button class=\"tile" + (piece.wide ? " wide" : "") + "\" type=\"button\" data-art-index=\"" + index + "\" data-group=\"" + esc(piece.group || "Studio") + "\">" +
           "<img src=\"" + esc(src) + "\" alt=\"" + esc(piece.alt || piece.title || "Artwork") + "\" width=\"" + Number(piece.width || 1200) + "\" height=\"" + Number(piece.height || 1200) + "\" loading=\"lazy\" decoding=\"async\">" +
           "<span class=\"cap\"><span>" + esc(piece.title || "Untitled") + "</span><small>" + pad(index + 1) + "</small></span>" +
         "</button>"

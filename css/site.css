@@ -414,6 +414,7 @@ h2 {
   break-inside: avoid;
   overflow: hidden;
 }
+.tile.wide { column-span: all; }
 .tile img { width: 100%; height: auto; transition: transform 0.45s ease; }
 .tile:hover img { transform: scale(1.03); }
 .tile .cap {
