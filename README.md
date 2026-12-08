@@ -51,6 +51,10 @@ Drop the preview in `images/projects/`. A wide 1200×750 image works best. If yo
 
 The gallery is a masonry grid. Click a piece to open the lightbox. Arrow keys move between pieces, Escape closes it.
 
+A row with `"hidden": true` stays in the file and is left out of the public grid, the filters, the hero reel, and the piece count. `"year"` shows in the lightbox when it is set.
+
+To hide, edit, delete, or add pieces in the browser, open `/admin`. That page is not in the public nav. Setup is in `ADMIN.md`.
+
 Titles that still say `TODO` are labels from the previous site, not final names.
 
 Artwork harvested from the other public repos lives in `images/art/display` (what the page loads) and `images/art/originals` (the files as they were in those repos). Each gallery row’s `meta` names the source path. Peptide product photos, charts, and favicons were not treated as artwork.
