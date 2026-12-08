@@ -1819,7 +1819,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/TOOT/meme4.webp",
-    "source": "TOOT/meme4.webp"
+    "source": "TOOT/meme4.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/7a3964345ec0.jpg",
