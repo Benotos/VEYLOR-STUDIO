@@ -1,0 +1,137 @@
+[
+  {
+    "src": "images/art/meme1.jpg",
+    "alt": "Campaign art from the studio archive",
+    "title": "Campaign art",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme2.jpg",
+    "alt": "Character design from the studio archive",
+    "title": "Character design",
+    "meta": "TODO: piece title and year",
+    "wide": true,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme3.jpg",
+    "alt": "Launch visual from the studio archive",
+    "title": "Launch visual",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme4.jpg",
+    "alt": "Meme art from the studio archive",
+    "title": "Meme art",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 956,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme5.jpg",
+    "alt": "PFP art from the studio archive",
+    "title": "PFP art",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme6.jpg",
+    "alt": "Story piece from the studio archive",
+    "title": "Story piece",
+    "meta": "TODO: piece title and year",
+    "wide": true,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme7.jpg",
+    "alt": "Character scene from the studio archive",
+    "title": "Character scene",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 959
+  },
+  {
+    "src": "images/art/meme8.jpg",
+    "alt": "Meme art from the studio archive",
+    "title": "Meme art",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme9.jpg",
+    "alt": "Campaign art from the studio archive",
+    "title": "Campaign art",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1208
+  },
+  {
+    "src": "images/art/meme10.jpg",
+    "alt": "Community art from the studio archive",
+    "title": "Community art",
+    "meta": "TODO: piece title and year",
+    "wide": true,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme11.jpg",
+    "alt": "Launch visual from the studio archive",
+    "title": "Launch visual",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/meme12.jpg",
+    "alt": "Character art from the studio archive",
+    "title": "Character art",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "src": "images/art/one-chain.jpg",
+    "alt": "Character holding a glowing chain mark, with the words One Chain To Rule Them All",
+    "title": "One Chain To Rule Them All",
+    "meta": "TODO: year. Display file is a compressed copy of one-chain-original.png",
+    "wide": true,
+    "width": 1800,
+    "height": 1698
+  },
+  {
+    "src": "images/brand/veylor.jpg",
+    "alt": "Illustrated character portrait with cracked black hair and amber eyes",
+    "title": "Character portrait",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 400,
+    "height": 400
+  },
+  {
+    "src": "images/brand/benotos.jpg",
+    "alt": "Illustrated portrait in a hoodie against a chart halo",
+    "title": "Studio portrait",
+    "meta": "TODO: piece title and year",
+    "wide": false,
+    "width": 400,
+    "height": 400
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="PixelForge">
+  <rect width="1200" height="750" fill="#090909"/>
+  <circle cx="980" cy="120" r="280" fill="#f0ece3" opacity="0.09"/>
+  <circle cx="80" cy="680" r="220" fill="#9945ff" opacity="0.08"/>
+  <text x="1040" y="620" fill="#f0ece3" opacity="0.16" font-family="Arial Black, Impact, sans-serif" font-size="280">15</text>
+  <rect x="0" y="0" width="12" height="750" fill="#f0ece3"/>
+  <text x="72" y="88" fill="#f0ece3" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" letter-spacing="5">AGENT</text>
+  <text x="72" y="360" fill="#f3efe6" font-family="Arial Black, Impact, sans-serif" font-size="96">PixelForge</text>
+  <rect x="72" y="392" width="148" height="8" fill="#f0ece3"/>
+  <text x="72" y="680" fill="#b7b2a6" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" letter-spacing="1.5">AIBTC   ·   Stacks</text>
+</svg>
