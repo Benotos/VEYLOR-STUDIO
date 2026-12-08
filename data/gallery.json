@@ -1996,5 +1996,27 @@
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/wojak.jpg",
     "source": "RTM-WEBSITE/wojak.jpg"
+  },
+  {
+    "src": "images/art/display/e80caa00408d.jpg",
+    "alt": "Return to Memes \u2014 fwog. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes \u2014 fwog",
+    "meta": "From RTM-WEBSITE/fwog.png",
+    "group": "Return to Memes",
+    "width": 200,
+    "height": 200,
+    "original": "images/art/originals/RTM-WEBSITE/fwog.png",
+    "source": "RTM-WEBSITE/fwog.png"
+  },
+  {
+    "src": "images/art/display/77b07b2baf59.jpg",
+    "alt": "Return to Memes \u2014 mog. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes \u2014 mog",
+    "meta": "From RTM-WEBSITE/mog.png",
+    "group": "Return to Memes",
+    "width": 500,
+    "height": 500,
+    "original": "images/art/originals/RTM-WEBSITE/mog.png",
+    "source": "RTM-WEBSITE/mog.png"
   }
 ]
