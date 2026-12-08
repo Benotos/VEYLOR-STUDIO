@@ -8,6 +8,8 @@ python3 -m http.server 4321
 
 Open `http://127.0.0.1:4321/`.
 
+Pasting `https://www.veylor.fun/` in Discord, WhatsApp, Slack, iMessage, or X loads the card in `images/brand/og.jpg`. The tags are in `index.html`. Chat apps cache that card, so a new image shows up after the next deploy and after the app refreshes its preview.
+
 `dev.html` and `art.html` redirect to `#projects` and `#gallery`.
 
 ## Add a project
