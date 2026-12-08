@@ -187,7 +187,10 @@
     lightboxImage.src = asset(piece.src);
     lightboxImage.alt = piece.alt || piece.title || "Artwork";
     lightboxTitle.textContent = piece.title || "Untitled";
-    lightboxMeta.textContent = (piece.meta || "") + "  ·  " + pad(state.artIndex + 1) + " / " + pad(state.gallery.length);
+    var metaBits = [];
+    if (piece.year) metaBits.push(String(piece.year));
+    if (piece.meta) metaBits.push(piece.meta);
+    lightboxMeta.textContent = metaBits.join("  ·  ") + "  ·  " + pad(state.artIndex + 1) + " / " + pad(state.gallery.length);
   }
 
   function openArt(index, trigger) {
@@ -379,7 +382,7 @@
     fetch("data/gallery.json").then(function (res) { if (!res.ok) throw new Error("gallery"); return res.json(); })
   ]).then(function (payload) {
     state.projects = payload[0];
-    state.gallery = payload[1];
+    state.gallery = payload[1].filter(function (piece) { return piece && !piece.hidden; });
     counts();
     renderReel();
     renderFeatured();

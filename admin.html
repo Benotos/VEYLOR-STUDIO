@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Private gallery admin for Veylor Studio.">
+  <title>Gallery admin — Veylor Studio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <a class="skip" href="#admin-grid">Skip to the gallery</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="wordmark" href="index.html">VEYLOR<span>.</span>STUDIO</a>
+    <p class="admin-mark">ADMIN</p>
+    <div class="admin-nav-actions">
+      <span id="who" class="admin-who">Not connected</span>
+      <button class="btn btn-ghost" id="forget" type="button" hidden>Forget token</button>
+      <button class="btn btn-acid" id="save" type="button" disabled>Save</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <p id="status" class="admin-status" role="status">Paste a fine-grained GitHub token to load the gallery from Benotos/VEYLOR-STUDIO.</p>
+
+    <section id="gate" class="admin-gate">
+      <p class="kicker"><span>PRIVATE</span><span>NOT LINKED FROM THE SITE</span></p>
+      <h1>Gallery admin</h1>
+      <p>The token stays in this browser. It is sent only to <code>api.github.com</code>, and it is never written into the repo.</p>
+      <form id="token-form">
+        <label for="token">Fine-grained personal access token</label>
+        <input id="token" name="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required>
+        <button class="btn btn-acid" type="submit">Connect</button>
+      </form>
+      <p class="admin-hint">Contents: Read and write, on Benotos/VEYLOR-STUDIO only. Steps are in <code>ADMIN.md</code>.</p>
+    </section>
+
+    <section id="studio" hidden>
+      <div class="admin-tools">
+        <form id="drop" class="admin-drop">
+          <p><strong>Add art.</strong> Drop images here, or choose files. Several at once is fine. They are resized to 1800px wide before the commit.</p>
+          <div class="admin-drop-row">
+            <label class="btn btn-ghost" for="files">Choose files</label>
+            <input id="files" type="file" accept="image/*" multiple>
+            <label for="default-group">Category for new files</label>
+            <input id="default-group" type="text" value="Commissions" list="group-list" autocomplete="off">
+          </div>
+        </form>
+        <div class="admin-filters" id="view-filters" role="toolbar" aria-label="Filter the admin grid">
+          <button type="button" data-view="all" aria-pressed="true">All</button>
+          <button type="button" data-view="visible" aria-pressed="false">Visible</button>
+          <button type="button" data-view="hidden" aria-pressed="false">Hidden</button>
+          <label class="admin-search">
+            <span class="sr-only">Search titles</span>
+            <input id="search" type="search" placeholder="Search titles">
+          </label>
+        </div>
+      </div>
+
+      <div class="admin-layout">
+        <div id="admin-grid" class="admin-grid" aria-live="polite"></div>
+        <aside id="editor" class="admin-editor" aria-live="polite">
+          <p class="admin-editor-empty">Select a piece to edit the title, category, or year, or to hide or delete it.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <datalist id="group-list"></datalist>
+  <script src="js/admin.js"></script>
+</body>
+</html>
