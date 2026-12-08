@@ -55,7 +55,7 @@ Titles that still say `TODO` are labels from the previous site, not final names.
 
 Artwork harvested from the other public repos lives in `images/art/display` (what the page loads) and `images/art/originals` (the files as they were in those repos). Each gallery row’s `meta` names the source path. Peptide product photos, charts, and favicons were not treated as artwork.
 
-Pieces Benotos sent outside GitHub are in `images/art/originals/commissions`. Forty of those are already in the gallery, grouped as Damonks, $BUB, SAMU, PWEG, HOPER, $DERK, Doodles, $MEGUSTA, FRUG, WOJAK 2.0, Duck, Pudgy Penguins, Solana Bull, and Commissions for pieces with no name on the art. Set `"wide": true` on a gallery row when the image is a banner, and `"feature": true` to put it in the hero reel.
+Pieces Benotos sent outside GitHub are in `images/art/originals/commissions`. Sixty of those are already in the gallery, grouped as Damonks, $BUB, SAMU, PWEG, HOPER, $DERK, Doodles, $MEGUSTA, FRUG, WOJAK 2.0, Duck, Pudgy Penguins, Solana Bull, $RONKE, Bonke, $SEPE, Pepe, Frigger, Frenchie, WONKE, Pepe Bear, and Commissions for pieces with no name on the art. Set `"wide": true` on a gallery row when the image is a banner, and `"feature": true` to put it in the hero reel.
 
 ## TODOs still open
 
