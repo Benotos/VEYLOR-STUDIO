@@ -1036,16 +1036,6 @@
     "group": "Studio"
   },
   {
-    "src": "images/brand/benotos.jpg",
-    "alt": "Illustrated portrait in a hoodie against a chart halo",
-    "title": "Studio portrait",
-    "meta": "TODO: piece title and year",
-    "wide": false,
-    "width": 400,
-    "height": 400,
-    "group": "Studio"
-  },
-  {
     "src": "images/art/display/e7c86b518396.jpg",
     "alt": "$ANDY meme 1. Artwork file from the andy-on-solana repository.",
     "title": "$ANDY meme 1",
@@ -1384,7 +1374,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/ANTIWORK/meme4.webp",
-    "source": "ANTIWORK/meme4.webp"
+    "source": "ANTIWORK/meme4.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/33c504441c56.jpg",
@@ -1412,52 +1403,56 @@
   },
   {
     "src": "images/art/display/2c8459fdbca2.jpg",
-    "alt": "$CWAT \u2014 cwat flowers. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat flowers",
+    "alt": "$CWAT — cwat flowers. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — cwat flowers",
     "meta": "From cwat-site/assets/cwat-flowers.jpg",
     "group": "$CWAT",
     "width": 680,
     "height": 680,
     "original": "images/art/originals/cwat-site/cwat-flowers.jpg",
-    "source": "cwat-site/assets/cwat-flowers.jpg"
+    "source": "cwat-site/assets/cwat-flowers.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/88510cd64e02.jpg",
-    "alt": "$CWAT \u2014 cwat forest glow. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat forest glow",
+    "alt": "$CWAT — cwat forest glow. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — cwat forest glow",
     "meta": "From cwat-site/assets/cwat-forest-glow.jpg",
     "group": "$CWAT",
     "width": 680,
     "height": 680,
     "original": "images/art/originals/cwat-site/cwat-forest-glow.jpg",
-    "source": "cwat-site/assets/cwat-forest-glow.jpg"
+    "source": "cwat-site/assets/cwat-forest-glow.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/e00f790a43c9.jpg",
-    "alt": "$CWAT \u2014 cwat giant. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat giant",
+    "alt": "$CWAT — cwat giant. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — cwat giant",
     "meta": "From cwat-site/assets/cwat-giant.jpg",
     "group": "$CWAT",
     "width": 510,
     "height": 680,
     "original": "images/art/originals/cwat-site/cwat-giant.jpg",
-    "source": "cwat-site/assets/cwat-giant.jpg"
+    "source": "cwat-site/assets/cwat-giant.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/e642bfbed7f6.jpg",
-    "alt": "$CWAT \u2014 cwat head. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat head",
+    "alt": "$CWAT — cwat head. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — cwat head",
     "meta": "From cwat-site/assets/cwat-head.png",
     "group": "$CWAT",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/cwat-site/cwat-head.png",
-    "source": "cwat-site/assets/cwat-head.png"
+    "source": "cwat-site/assets/cwat-head.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/2393db26c9e5.jpg",
-    "alt": "$CWAT \u2014 cwat river. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat river",
+    "alt": "$CWAT — cwat river. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — cwat river",
     "meta": "From cwat-site/assets/cwat-river.jpg",
     "group": "$CWAT",
     "width": 680,
@@ -1467,80 +1462,26 @@
   },
   {
     "src": "images/art/display/bea3a22a77b9.jpg",
-    "alt": "$CWAT \u2014 cwat ruins. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat ruins",
+    "alt": "$CWAT — cwat ruins. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — cwat ruins",
     "meta": "Same file as cwat-site/assets/cwat-ruins.jpg and cwat-site/assets/cwat-preview.jpg",
     "group": "$CWAT",
     "width": 680,
     "height": 680,
     "original": "images/art/originals/cwat-site/cwat-ruins.jpg",
-    "source": "cwat-site/assets/cwat-ruins.jpg"
+    "source": "cwat-site/assets/cwat-ruins.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/101df2dfc3f1.jpg",
-    "alt": "$CWAT \u2014 hero background. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 hero background",
+    "alt": "$CWAT — hero background. Artwork file from the cwat-site repository.",
+    "title": "$CWAT — hero background",
     "meta": "From cwat-site/assets/hero-background.webp",
     "group": "$CWAT",
     "width": 1400,
     "height": 778,
     "original": "images/art/originals/cwat-site/hero-background.webp",
     "source": "cwat-site/assets/hero-background.webp"
-  },
-  {
-    "src": "images/art/display/b3acda38b391.jpg",
-    "alt": "$CWAT \u2014 left ear. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 left ear",
-    "meta": "From cwat-site/assets/left_ear.png",
-    "group": "$CWAT",
-    "width": 725,
-    "height": 742,
-    "original": "images/art/originals/cwat-site/left_ear.png",
-    "source": "cwat-site/assets/left_ear.png"
-  },
-  {
-    "src": "images/art/display/e49281eecb0a.jpg",
-    "alt": "$CWAT \u2014 left eye. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 left eye",
-    "meta": "From cwat-site/assets/left_eye.png",
-    "group": "$CWAT",
-    "width": 646,
-    "height": 660,
-    "original": "images/art/originals/cwat-site/left_eye.png",
-    "source": "cwat-site/assets/left_eye.png"
-  },
-  {
-    "src": "images/art/display/6a53e93ddb23.jpg",
-    "alt": "$CWAT \u2014 mouth. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 mouth",
-    "meta": "From cwat-site/assets/mouth.png",
-    "group": "$CWAT",
-    "width": 741,
-    "height": 486,
-    "original": "images/art/originals/cwat-site/mouth.png",
-    "source": "cwat-site/assets/mouth.png"
-  },
-  {
-    "src": "images/art/display/6a4013a61914.jpg",
-    "alt": "$CWAT \u2014 right ear. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 right ear",
-    "meta": "From cwat-site/assets/right_ear.png",
-    "group": "$CWAT",
-    "width": 741,
-    "height": 742,
-    "original": "images/art/originals/cwat-site/right_ear.png",
-    "source": "cwat-site/assets/right_ear.png"
-  },
-  {
-    "src": "images/art/display/2014abc91b97.jpg",
-    "alt": "$CWAT \u2014 right eye. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 right eye",
-    "meta": "From cwat-site/assets/right_eye.png",
-    "group": "$CWAT",
-    "width": 716,
-    "height": 714,
-    "original": "images/art/originals/cwat-site/right_eye.png",
-    "source": "cwat-site/assets/right_eye.png"
   },
   {
     "src": "images/art/display/281cfaa1b435.jpg",
@@ -1730,50 +1671,6 @@
     "source": "neet/meme5.jpg"
   },
   {
-    "src": "images/art/display/5f306aaabd68.jpg",
-    "alt": "$LOBSTER logo. Artwork file from the lobsterfied repository.",
-    "title": "$LOBSTER logo",
-    "meta": "From lobsterfied/logo.png",
-    "group": "$LOBSTER",
-    "width": 1400,
-    "height": 1400,
-    "original": "images/art/originals/lobsterfied/logo.png",
-    "source": "lobsterfied/logo.png"
-  },
-  {
-    "src": "images/art/display/f9ddbd023320.jpg",
-    "alt": "$LOBSTER meme 1. Artwork file from the lobsterfied repository.",
-    "title": "$LOBSTER meme 1",
-    "meta": "From lobsterfied/meme1.webp",
-    "group": "$LOBSTER",
-    "width": 1400,
-    "height": 1868,
-    "original": "images/art/originals/lobsterfied/meme1.webp",
-    "source": "lobsterfied/meme1.webp"
-  },
-  {
-    "src": "images/art/display/d233794ca0e5.jpg",
-    "alt": "$LOBSTER meme 2. Artwork file from the lobsterfied repository.",
-    "title": "$LOBSTER meme 2",
-    "meta": "From lobsterfied/meme2.webp",
-    "group": "$LOBSTER",
-    "width": 1400,
-    "height": 1868,
-    "original": "images/art/originals/lobsterfied/meme2.webp",
-    "source": "lobsterfied/meme2.webp"
-  },
-  {
-    "src": "images/art/display/c7fb9abcd562.jpg",
-    "alt": "$LOBSTER meme 3. Artwork file from the lobsterfied repository.",
-    "title": "$LOBSTER meme 3",
-    "meta": "From lobsterfied/meme3.webp",
-    "group": "$LOBSTER",
-    "width": 1400,
-    "height": 1868,
-    "original": "images/art/originals/lobsterfied/meme3.webp",
-    "source": "lobsterfied/meme3.webp"
-  },
-  {
     "src": "images/art/display/46ed3a21463d.jpg",
     "alt": "$MOGGED meme 1. Artwork file from the MOGGED repository.",
     "title": "$MOGGED meme 1",
@@ -1782,7 +1679,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/MOGGED/meme1.webp",
-    "source": "MOGGED/meme1.webp"
+    "source": "MOGGED/meme1.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/7fe131d7c435.jpg",
@@ -1793,7 +1691,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/MOGGED/meme2.webp",
-    "source": "MOGGED/meme2.webp"
+    "source": "MOGGED/meme2.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/4c18ccdc401c.jpg",
@@ -1804,7 +1703,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/MOGGED/meme3.webp",
-    "source": "MOGGED/meme3.webp"
+    "source": "MOGGED/meme3.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/8083ed0c8ed5.jpg",
@@ -1826,7 +1726,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/MOGGED/meme5.webp",
-    "source": "MOGGED/meme5.webp"
+    "source": "MOGGED/meme5.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/e903ee897c3b.jpg",
@@ -1837,7 +1738,8 @@
     "width": 1400,
     "height": 764,
     "original": "images/art/originals/MOGGED/meme6.webp",
-    "source": "MOGGED/meme6.webp"
+    "source": "MOGGED/meme6.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/99db29bbbd6e.jpg",
@@ -1848,7 +1750,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/MOGGED/meme7.webp",
-    "source": "MOGGED/meme7.webp"
+    "source": "MOGGED/meme7.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/9c9171a27bdb.jpg",
@@ -1859,7 +1762,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/MOGGED/meme8.webp",
-    "source": "MOGGED/meme8.webp"
+    "source": "MOGGED/meme8.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/7af73830caec.jpg",
@@ -1870,7 +1774,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/TOOT/mascot.png",
-    "source": "TOOT/mascot.png"
+    "source": "TOOT/mascot.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/16401de2606b.jpg",
@@ -1947,7 +1852,8 @@
     "width": 1000,
     "height": 1000,
     "original": "images/art/originals/trust-protocol/logo.png",
-    "source": "trust-protocol/logo.png"
+    "source": "trust-protocol/logo.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/616e206a330b.jpg",
@@ -1958,7 +1864,8 @@
     "width": 1280,
     "height": 1280,
     "original": "images/art/originals/trust-protocol/meme1.jpg",
-    "source": "trust-protocol/meme1.jpg"
+    "source": "trust-protocol/meme1.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/5aed29bbb193.jpg",
@@ -1969,7 +1876,8 @@
     "width": 828,
     "height": 1024,
     "original": "images/art/originals/trust-protocol/meme10.jpg",
-    "source": "trust-protocol/meme10.jpg"
+    "source": "trust-protocol/meme10.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/02c70bbd20cc.jpg",
@@ -1980,7 +1888,8 @@
     "width": 828,
     "height": 994,
     "original": "images/art/originals/trust-protocol/meme11.jpg",
-    "source": "trust-protocol/meme11.jpg"
+    "source": "trust-protocol/meme11.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/3eb730b9e636.jpg",
@@ -1991,7 +1900,8 @@
     "width": 828,
     "height": 1024,
     "original": "images/art/originals/trust-protocol/meme12.jpg",
-    "source": "trust-protocol/meme12.jpg"
+    "source": "trust-protocol/meme12.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/1680275a4d37.jpg",
@@ -2002,7 +1912,8 @@
     "width": 828,
     "height": 994,
     "original": "images/art/originals/trust-protocol/meme13.jpg",
-    "source": "trust-protocol/meme13.jpg"
+    "source": "trust-protocol/meme13.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/e6d60c886cdc.jpg",
@@ -2013,7 +1924,8 @@
     "width": 828,
     "height": 1024,
     "original": "images/art/originals/trust-protocol/meme14.jpg",
-    "source": "trust-protocol/meme14.jpg"
+    "source": "trust-protocol/meme14.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/bd781d7a991b.jpg",
@@ -2024,7 +1936,8 @@
     "width": 828,
     "height": 1036,
     "original": "images/art/originals/trust-protocol/meme15.jpg",
-    "source": "trust-protocol/meme15.jpg"
+    "source": "trust-protocol/meme15.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/98b6fad73127.jpg",
@@ -2035,7 +1948,8 @@
     "width": 828,
     "height": 1036,
     "original": "images/art/originals/trust-protocol/meme16.jpg",
-    "source": "trust-protocol/meme16.jpg"
+    "source": "trust-protocol/meme16.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/63ef0dae6195.jpg",
@@ -2046,7 +1960,8 @@
     "width": 828,
     "height": 1034,
     "original": "images/art/originals/trust-protocol/meme17.jpg",
-    "source": "trust-protocol/meme17.jpg"
+    "source": "trust-protocol/meme17.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/69dfbd1e3394.jpg",
@@ -2057,7 +1972,8 @@
     "width": 626,
     "height": 626,
     "original": "images/art/originals/trust-protocol/meme2.jpg",
-    "source": "trust-protocol/meme2.jpg"
+    "source": "trust-protocol/meme2.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/e140826c9d05.jpg",
@@ -2068,7 +1984,8 @@
     "width": 819,
     "height": 1024,
     "original": "images/art/originals/trust-protocol/meme3.jpg",
-    "source": "trust-protocol/meme3.jpg"
+    "source": "trust-protocol/meme3.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/94bb118d86f2.jpg",
@@ -2079,7 +1996,8 @@
     "width": 828,
     "height": 1032,
     "original": "images/art/originals/trust-protocol/meme4.jpg",
-    "source": "trust-protocol/meme4.jpg"
+    "source": "trust-protocol/meme4.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/d7b0b1670309.jpg",
@@ -2090,7 +2008,8 @@
     "width": 822,
     "height": 1024,
     "original": "images/art/originals/trust-protocol/meme5.jpg",
-    "source": "trust-protocol/meme5.jpg"
+    "source": "trust-protocol/meme5.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/f893cbd55b78.jpg",
@@ -2101,7 +2020,8 @@
     "width": 828,
     "height": 1036,
     "original": "images/art/originals/trust-protocol/meme6.jpg",
-    "source": "trust-protocol/meme6.jpg"
+    "source": "trust-protocol/meme6.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/edfd14b55577.jpg",
@@ -2112,7 +2032,8 @@
     "width": 828,
     "height": 1036,
     "original": "images/art/originals/trust-protocol/meme7.jpg",
-    "source": "trust-protocol/meme7.jpg"
+    "source": "trust-protocol/meme7.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/d3dbc9b29287.jpg",
@@ -2123,7 +2044,8 @@
     "width": 828,
     "height": 1036,
     "original": "images/art/originals/trust-protocol/meme8.jpg",
-    "source": "trust-protocol/meme8.jpg"
+    "source": "trust-protocol/meme8.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/2d4c80162a18.jpg",
@@ -2134,7 +2056,8 @@
     "width": 828,
     "height": 924,
     "original": "images/art/originals/trust-protocol/meme9.jpg",
-    "source": "trust-protocol/meme9.jpg"
+    "source": "trust-protocol/meme9.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/68cefb8e335d.jpg",
@@ -2145,7 +2068,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/-DICHI/logo.jpg",
-    "source": "-DICHI/logo.jpg"
+    "source": "-DICHI/logo.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/60d31e2d9a8b.jpg",
@@ -2156,7 +2080,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme1.png",
-    "source": "-DICHI/memes/meme1.png"
+    "source": "-DICHI/memes/meme1.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/b4d44c772f18.jpg",
@@ -2167,7 +2092,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme10.png",
-    "source": "-DICHI/memes/meme10.png"
+    "source": "-DICHI/memes/meme10.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/0152b7190c6d.jpg",
@@ -2178,7 +2104,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme2.png",
-    "source": "-DICHI/memes/meme2.png"
+    "source": "-DICHI/memes/meme2.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/475dccfe7abb.jpg",
@@ -2189,7 +2116,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme3.png",
-    "source": "-DICHI/memes/meme3.png"
+    "source": "-DICHI/memes/meme3.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/2e9d9c6de534.jpg",
@@ -2200,7 +2128,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme4.png",
-    "source": "-DICHI/memes/meme4.png"
+    "source": "-DICHI/memes/meme4.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/140eef71c9af.jpg",
@@ -2211,7 +2140,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme5.png",
-    "source": "-DICHI/memes/meme5.png"
+    "source": "-DICHI/memes/meme5.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/62654c5861eb.jpg",
@@ -2222,7 +2152,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme6.png",
-    "source": "-DICHI/memes/meme6.png"
+    "source": "-DICHI/memes/meme6.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/49a2a6957fc9.jpg",
@@ -2233,7 +2164,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme7.png",
-    "source": "-DICHI/memes/meme7.png"
+    "source": "-DICHI/memes/meme7.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/276e9608558b.jpg",
@@ -2244,7 +2176,8 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme8.png",
-    "source": "-DICHI/memes/meme8.png"
+    "source": "-DICHI/memes/meme8.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/eb6c7ebb92ca.jpg",
@@ -2255,304 +2188,332 @@
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/meme9.png",
-    "source": "-DICHI/memes/meme9.png"
+    "source": "-DICHI/memes/meme9.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/2ba1a5231e6e.jpg",
-    "alt": "DICHI trait \u2014 beanie. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 beanie",
+    "alt": "DICHI trait — beanie. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — beanie",
     "meta": "From -DICHI/traits/beanie.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/beanie.png",
-    "source": "-DICHI/traits/beanie.png"
+    "source": "-DICHI/traits/beanie.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/a76bb3237c0f.jpg",
-    "alt": "DICHI trait \u2014 bowtie. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 bowtie",
+    "alt": "DICHI trait — bowtie. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — bowtie",
     "meta": "From -DICHI/traits/bowtie.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/bowtie.png",
-    "source": "-DICHI/traits/bowtie.png"
+    "source": "-DICHI/traits/bowtie.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/8a07c4e6ea35.jpg",
-    "alt": "DICHI trait \u2014 cap. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 cap",
+    "alt": "DICHI trait — cap. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — cap",
     "meta": "From -DICHI/traits/cap.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/cap.png",
-    "source": "-DICHI/traits/cap.png"
+    "source": "-DICHI/traits/cap.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/773a2aece678.jpg",
-    "alt": "DICHI trait \u2014 cig. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 cig",
+    "alt": "DICHI trait — cig. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — cig",
     "meta": "From -DICHI/traits/cig.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/cig.png",
-    "source": "-DICHI/traits/cig.png"
+    "source": "-DICHI/traits/cig.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/b807c1f46844.jpg",
-    "alt": "DICHI trait \u2014 cowboy. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 cowboy",
+    "alt": "DICHI trait — cowboy. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — cowboy",
     "meta": "From -DICHI/traits/cowboy.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/cowboy.png",
-    "source": "-DICHI/traits/cowboy.png"
+    "source": "-DICHI/traits/cowboy.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/521eeacb189f.jpg",
-    "alt": "DICHI trait \u2014 crown. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 crown",
+    "alt": "DICHI trait — crown. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — crown",
     "meta": "From -DICHI/traits/crown.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/crown.png",
-    "source": "-DICHI/traits/crown.png"
+    "source": "-DICHI/traits/crown.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/4570c7bf1924.jpg",
-    "alt": "DICHI trait \u2014 earring. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 earring",
+    "alt": "DICHI trait — earring. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — earring",
     "meta": "From -DICHI/traits/earring.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/earring.png",
-    "source": "-DICHI/traits/earring.png"
+    "source": "-DICHI/traits/earring.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/7201636b401f.jpg",
-    "alt": "DICHI trait \u2014 gold chain. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 gold chain",
+    "alt": "DICHI trait — gold chain. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — gold chain",
     "meta": "From -DICHI/traits/gold_chain.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/gold_chain.png",
-    "source": "-DICHI/traits/gold_chain.png"
+    "source": "-DICHI/traits/gold_chain.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/cd922b48403d.jpg",
-    "alt": "DICHI trait \u2014 grin. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 grin",
+    "alt": "DICHI trait — grin. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — grin",
     "meta": "From -DICHI/traits/grin.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/grin.png",
-    "source": "-DICHI/traits/grin.png"
+    "source": "-DICHI/traits/grin.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/a882f78c55a8.jpg",
-    "alt": "DICHI trait \u2014 halo. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 halo",
+    "alt": "DICHI trait — halo. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — halo",
     "meta": "From -DICHI/traits/halo.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/halo.png",
-    "source": "-DICHI/traits/halo.png"
+    "source": "-DICHI/traits/halo.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/14939a325863.jpg",
-    "alt": "DICHI trait \u2014 hearts. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 hearts",
+    "alt": "DICHI trait — hearts. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — hearts",
     "meta": "From -DICHI/traits/hearts.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/hearts.png",
-    "source": "-DICHI/traits/hearts.png"
+    "source": "-DICHI/traits/hearts.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/5cd6c63363d7.jpg",
-    "alt": "DICHI trait \u2014 hoodie. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 hoodie",
+    "alt": "DICHI trait — hoodie. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — hoodie",
     "meta": "From -DICHI/traits/hoodie.png",
     "group": "DICHI",
     "width": 1024,
     "height": 1024,
     "original": "images/art/originals/-DICHI/hoodie.png",
-    "source": "-DICHI/traits/hoodie.png"
+    "source": "-DICHI/traits/hoodie.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/67556f17057a.jpg",
-    "alt": "DICHI trait \u2014 jersey. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 jersey",
+    "alt": "DICHI trait — jersey. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — jersey",
     "meta": "From -DICHI/traits/jersey.png",
     "group": "DICHI",
     "width": 1024,
     "height": 1024,
     "original": "images/art/originals/-DICHI/jersey.png",
-    "source": "-DICHI/traits/jersey.png"
+    "source": "-DICHI/traits/jersey.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/26b66195e18c.jpg",
-    "alt": "DICHI trait \u2014 laser. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 laser",
+    "alt": "DICHI trait — laser. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — laser",
     "meta": "From -DICHI/traits/laser.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/laser.png",
-    "source": "-DICHI/traits/laser.png"
+    "source": "-DICHI/traits/laser.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/436d8b45b58b.jpg",
-    "alt": "DICHI trait \u2014 monocle. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 monocle",
+    "alt": "DICHI trait — monocle. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — monocle",
     "meta": "From -DICHI/traits/monocle.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/monocle.png",
-    "source": "-DICHI/traits/monocle.png"
+    "source": "-DICHI/traits/monocle.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/fdc79bcf175c.jpg",
-    "alt": "DICHI trait \u2014 party. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 party",
+    "alt": "DICHI trait — party. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — party",
     "meta": "From -DICHI/traits/party.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/party.png",
-    "source": "-DICHI/traits/party.png"
+    "source": "-DICHI/traits/party.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/7fab8e0dfec7.jpg",
-    "alt": "DICHI trait \u2014 pipe. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 pipe",
+    "alt": "DICHI trait — pipe. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — pipe",
     "meta": "From -DICHI/traits/pipe.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/pipe.png",
-    "source": "-DICHI/traits/pipe.png"
+    "source": "-DICHI/traits/pipe.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/eafa700d410b.jpg",
-    "alt": "DICHI trait \u2014 robe. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 robe",
+    "alt": "DICHI trait — robe. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — robe",
     "meta": "From -DICHI/traits/robe.png",
     "group": "DICHI",
     "width": 1024,
     "height": 1024,
     "original": "images/art/originals/-DICHI/robe.png",
-    "source": "-DICHI/traits/robe.png"
+    "source": "-DICHI/traits/robe.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/fe238a24a067.jpg",
-    "alt": "DICHI trait \u2014 smile. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 smile",
+    "alt": "DICHI trait — smile. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — smile",
     "meta": "From -DICHI/traits/smile.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/smile.png",
-    "source": "-DICHI/traits/smile.png"
+    "source": "-DICHI/traits/smile.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/80e87f0135ad.jpg",
-    "alt": "DICHI trait \u2014 stars. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 stars",
+    "alt": "DICHI trait — stars. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — stars",
     "meta": "From -DICHI/traits/stars.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/stars.png",
-    "source": "-DICHI/traits/stars.png"
+    "source": "-DICHI/traits/stars.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/6a8e112737c6.jpg",
-    "alt": "DICHI trait \u2014 suit. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 suit",
+    "alt": "DICHI trait — suit. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — suit",
     "meta": "From -DICHI/traits/suit.png",
     "group": "DICHI",
     "width": 1024,
     "height": 1024,
     "original": "images/art/originals/-DICHI/suit.png",
-    "source": "-DICHI/traits/suit.png"
+    "source": "-DICHI/traits/suit.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/f2a8fae48b35.jpg",
-    "alt": "DICHI trait \u2014 sunglasses. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 sunglasses",
+    "alt": "DICHI trait — sunglasses. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — sunglasses",
     "meta": "From -DICHI/traits/sunglasses.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/sunglasses.png",
-    "source": "-DICHI/traits/sunglasses.png"
+    "source": "-DICHI/traits/sunglasses.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/738f9b609092.jpg",
-    "alt": "DICHI trait \u2014 tongue. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 tongue",
+    "alt": "DICHI trait — tongue. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — tongue",
     "meta": "From -DICHI/traits/tongue.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/tongue.png",
-    "source": "-DICHI/traits/tongue.png"
+    "source": "-DICHI/traits/tongue.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/1a5fd491c14d.jpg",
-    "alt": "DICHI trait \u2014 tophat. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 tophat",
+    "alt": "DICHI trait — tophat. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — tophat",
     "meta": "From -DICHI/traits/tophat.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/tophat.png",
-    "source": "-DICHI/traits/tophat.png"
+    "source": "-DICHI/traits/tophat.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/f0a70cd9d19a.jpg",
-    "alt": "DICHI trait \u2014 tshirt. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 tshirt",
+    "alt": "DICHI trait — tshirt. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — tshirt",
     "meta": "From -DICHI/traits/tshirt.png",
     "group": "DICHI",
     "width": 1024,
     "height": 1024,
     "original": "images/art/originals/-DICHI/tshirt.png",
-    "source": "-DICHI/traits/tshirt.png"
+    "source": "-DICHI/traits/tshirt.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/cf28007d6ce9.jpg",
-    "alt": "DICHI trait \u2014 wings. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 wings",
+    "alt": "DICHI trait — wings. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — wings",
     "meta": "From -DICHI/traits/wings.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/wings.png",
-    "source": "-DICHI/traits/wings.png"
+    "source": "-DICHI/traits/wings.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/06cdf35cb3bb.jpg",
-    "alt": "DICHI trait \u2014 xeyes. Artwork file from the -DICHI repository.",
-    "title": "DICHI trait \u2014 xeyes",
+    "alt": "DICHI trait — xeyes. Artwork file from the -DICHI repository.",
+    "title": "DICHI trait — xeyes",
     "meta": "From -DICHI/traits/xeyes.png",
     "group": "DICHI",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/-DICHI/xeyes.png",
-    "source": "-DICHI/traits/xeyes.png"
+    "source": "-DICHI/traits/xeyes.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/5231f0c2a7df.jpg",
@@ -2563,7 +2524,8 @@
     "width": 1400,
     "height": 748,
     "original": "images/art/originals/RTM-WEBSITE/meme1.webp",
-    "source": "RTM-WEBSITE/meme1.webp"
+    "source": "RTM-WEBSITE/meme1.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/bee1fa3e53a9.jpg",
@@ -2574,7 +2536,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme10.webp",
-    "source": "RTM-WEBSITE/meme10.webp"
+    "source": "RTM-WEBSITE/meme10.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/7ea2e83fe987.jpg",
@@ -2585,7 +2548,8 @@
     "width": 1400,
     "height": 1378,
     "original": "images/art/originals/RTM-WEBSITE/meme11.webp",
-    "source": "RTM-WEBSITE/meme11.webp"
+    "source": "RTM-WEBSITE/meme11.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/136df9ba674d.jpg",
@@ -2596,7 +2560,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme12.webp",
-    "source": "RTM-WEBSITE/meme12.webp"
+    "source": "RTM-WEBSITE/meme12.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/1ed45b3d6adb.jpg",
@@ -2607,7 +2572,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme13.webp",
-    "source": "RTM-WEBSITE/meme13.webp"
+    "source": "RTM-WEBSITE/meme13.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/pepe-return-to-memes.jpg",
@@ -2620,7 +2586,8 @@
     "original": "images/art/originals/commissions/pepe-return-to-memes.png",
     "source": "RTM-WEBSITE/meme14.webp",
     "wide": false,
-    "feature": true
+    "feature": true,
+    "hidden": true
   },
   {
     "src": "images/art/display/a3a6b9f3c870.jpg",
@@ -2631,7 +2598,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme15.webp",
-    "source": "RTM-WEBSITE/meme15.webp"
+    "source": "RTM-WEBSITE/meme15.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/7b66777c19b4.jpg",
@@ -2642,7 +2610,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme2.webp",
-    "source": "RTM-WEBSITE/meme2.webp"
+    "source": "RTM-WEBSITE/meme2.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/ac9c7408f15c.jpg",
@@ -2653,7 +2622,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme3.webp",
-    "source": "RTM-WEBSITE/meme3.webp"
+    "source": "RTM-WEBSITE/meme3.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/ddc29e03cb5e.jpg",
@@ -2664,7 +2634,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme4.webp",
-    "source": "RTM-WEBSITE/meme4.webp"
+    "source": "RTM-WEBSITE/meme4.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/d162cf71b00c.jpg",
@@ -2675,7 +2646,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme5.webp",
-    "source": "RTM-WEBSITE/meme5.webp"
+    "source": "RTM-WEBSITE/meme5.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/c7a48f5ad3ec.jpg",
@@ -2686,7 +2658,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme6.webp",
-    "source": "RTM-WEBSITE/meme6.webp"
+    "source": "RTM-WEBSITE/meme6.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/5e371ec603a2.jpg",
@@ -2697,7 +2670,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme7.webp",
-    "source": "RTM-WEBSITE/meme7.webp"
+    "source": "RTM-WEBSITE/meme7.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/d0a924da30d4.jpg",
@@ -2708,7 +2682,8 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme8.webp",
-    "source": "RTM-WEBSITE/meme8.webp"
+    "source": "RTM-WEBSITE/meme8.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/496563c5e000.jpg",
@@ -2719,204 +2694,223 @@
     "width": 1400,
     "height": 1400,
     "original": "images/art/originals/RTM-WEBSITE/meme9.webp",
-    "source": "RTM-WEBSITE/meme9.webp"
+    "source": "RTM-WEBSITE/meme9.webp",
+    "hidden": true
   },
   {
     "src": "images/art/display/af4d908c778d.jpg",
-    "alt": "Return to Memes \u2014 billy. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 billy",
+    "alt": "Return to Memes — billy. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — billy",
     "meta": "From RTM-WEBSITE/billy.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/billy.png",
-    "source": "RTM-WEBSITE/billy.png"
+    "source": "RTM-WEBSITE/billy.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/fae95f16801b.jpg",
-    "alt": "Return to Memes \u2014 brett. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 brett",
+    "alt": "Return to Memes — brett. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — brett",
     "meta": "From RTM-WEBSITE/brett.jpg",
     "group": "Return to Memes",
     "width": 399,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/brett.jpg",
-    "source": "RTM-WEBSITE/brett.jpg"
+    "source": "RTM-WEBSITE/brett.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/826467562d5a.jpg",
-    "alt": "Return to Memes \u2014 catwifmask. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 catwifmask",
+    "alt": "Return to Memes — catwifmask. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — catwifmask",
     "meta": "From RTM-WEBSITE/catwifmask.jpg",
     "group": "Return to Memes",
     "width": 399,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/catwifmask.jpg",
-    "source": "RTM-WEBSITE/catwifmask.jpg"
+    "source": "RTM-WEBSITE/catwifmask.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/eca64b5978c4.jpg",
-    "alt": "Return to Memes \u2014 chillguy. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 chillguy",
+    "alt": "Return to Memes — chillguy. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — chillguy",
     "meta": "From RTM-WEBSITE/chillguy.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/chillguy.png",
-    "source": "RTM-WEBSITE/chillguy.png"
+    "source": "RTM-WEBSITE/chillguy.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/9106c8eb2b1c.jpg",
-    "alt": "Return to Memes \u2014 clippy. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 clippy",
+    "alt": "Return to Memes — clippy. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — clippy",
     "meta": "From RTM-WEBSITE/clippy.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/clippy.png",
-    "source": "RTM-WEBSITE/clippy.png"
+    "source": "RTM-WEBSITE/clippy.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/d240b87d5c02.jpg",
-    "alt": "Return to Memes \u2014 dogwifhat. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 dogwifhat",
+    "alt": "Return to Memes — dogwifhat. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — dogwifhat",
     "meta": "From RTM-WEBSITE/dogwifhat.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/dogwifhat.png",
-    "source": "RTM-WEBSITE/dogwifhat.png"
+    "source": "RTM-WEBSITE/dogwifhat.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/600a955fc322.jpg",
-    "alt": "Return to Memes \u2014 dolan. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 dolan",
+    "alt": "Return to Memes — dolan. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — dolan",
     "meta": "From RTM-WEBSITE/dolan.jpg",
     "group": "Return to Memes",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/dolan.jpg",
-    "source": "RTM-WEBSITE/dolan.jpg"
+    "source": "RTM-WEBSITE/dolan.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/04f897c5da11.jpg",
-    "alt": "Return to Memes \u2014 gigachad. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 gigachad",
+    "alt": "Return to Memes — gigachad. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — gigachad",
     "meta": "From RTM-WEBSITE/gigachad.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/gigachad.png",
-    "source": "RTM-WEBSITE/gigachad.png"
+    "source": "RTM-WEBSITE/gigachad.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/a57d86fddae6.jpg",
-    "alt": "Return to Memes \u2014 moodeng. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 moodeng",
+    "alt": "Return to Memes — moodeng. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — moodeng",
     "meta": "From RTM-WEBSITE/moodeng.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/moodeng.png",
-    "source": "RTM-WEBSITE/moodeng.png"
+    "source": "RTM-WEBSITE/moodeng.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/f0386690a6f0.jpg",
-    "alt": "Return to Memes \u2014 pepe. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 pepe",
+    "alt": "Return to Memes — pepe. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — pepe",
     "meta": "From RTM-WEBSITE/pepe.jpg",
     "group": "Return to Memes",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/pepe.jpg",
-    "source": "RTM-WEBSITE/pepe.jpg"
+    "source": "RTM-WEBSITE/pepe.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/8c19c65eb0ae.jpg",
-    "alt": "Return to Memes \u2014 pnut. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 pnut",
+    "alt": "Return to Memes — pnut. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — pnut",
     "meta": "From RTM-WEBSITE/pnut.jpg",
     "group": "Return to Memes",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/pnut.jpg",
-    "source": "RTM-WEBSITE/pnut.jpg"
+    "source": "RTM-WEBSITE/pnut.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/64159e7a2079.jpg",
-    "alt": "Return to Memes \u2014 ponke. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 ponke",
+    "alt": "Return to Memes — ponke. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — ponke",
     "meta": "From RTM-WEBSITE/ponke.jpg",
     "group": "Return to Memes",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/ponke.jpg",
-    "source": "RTM-WEBSITE/ponke.jpg"
+    "source": "RTM-WEBSITE/ponke.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/09c7d9bb35e2.jpg",
-    "alt": "Return to Memes \u2014 popcat. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 popcat",
+    "alt": "Return to Memes — popcat. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — popcat",
     "meta": "From RTM-WEBSITE/popcat.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/popcat.png",
-    "source": "RTM-WEBSITE/popcat.png"
+    "source": "RTM-WEBSITE/popcat.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/72d0c3463102.jpg",
-    "alt": "Return to Memes \u2014 sigma. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 sigma",
+    "alt": "Return to Memes — sigma. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — sigma",
     "meta": "From RTM-WEBSITE/sigma.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/sigma.png",
-    "source": "RTM-WEBSITE/sigma.png"
+    "source": "RTM-WEBSITE/sigma.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/7b666d427a85.jpg",
-    "alt": "Return to Memes \u2014 unicornfartdust. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 unicornfartdust",
+    "alt": "Return to Memes — unicornfartdust. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — unicornfartdust",
     "meta": "From RTM-WEBSITE/unicornfartdust.jpg",
     "group": "Return to Memes",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/unicornfartdust.jpg",
-    "source": "RTM-WEBSITE/unicornfartdust.jpg"
+    "source": "RTM-WEBSITE/unicornfartdust.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/1ff5d115a767.jpg",
-    "alt": "Return to Memes \u2014 wojak. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 wojak",
+    "alt": "Return to Memes — wojak. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — wojak",
     "meta": "From RTM-WEBSITE/wojak.jpg",
     "group": "Return to Memes",
     "width": 400,
     "height": 400,
     "original": "images/art/originals/RTM-WEBSITE/wojak.jpg",
-    "source": "RTM-WEBSITE/wojak.jpg"
+    "source": "RTM-WEBSITE/wojak.jpg",
+    "hidden": true
   },
   {
     "src": "images/art/display/e80caa00408d.jpg",
-    "alt": "Return to Memes \u2014 fwog. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 fwog",
+    "alt": "Return to Memes — fwog. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — fwog",
     "meta": "From RTM-WEBSITE/fwog.png",
     "group": "Return to Memes",
     "width": 200,
     "height": 200,
     "original": "images/art/originals/RTM-WEBSITE/fwog.png",
-    "source": "RTM-WEBSITE/fwog.png"
+    "source": "RTM-WEBSITE/fwog.png",
+    "hidden": true
   },
   {
     "src": "images/art/display/77b07b2baf59.jpg",
-    "alt": "Return to Memes \u2014 mog. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes \u2014 mog",
+    "alt": "Return to Memes — mog. Artwork file from the RTM-WEBSITE repository.",
+    "title": "Return to Memes — mog",
     "meta": "From RTM-WEBSITE/mog.png",
     "group": "Return to Memes",
     "width": 500,
     "height": 500,
     "original": "images/art/originals/RTM-WEBSITE/mog.png",
-    "source": "RTM-WEBSITE/mog.png"
+    "source": "RTM-WEBSITE/mog.png",
+    "hidden": true
   }
 ]
