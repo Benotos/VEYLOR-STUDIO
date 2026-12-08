@@ -53,17 +53,19 @@ The gallery is a masonry grid. Click a piece to open the lightbox. Arrow keys mo
 
 Titles that still say `TODO` are labels from the previous site, not final names.
 
-## TODOs to fill in
+## TODOs still open
 
-- Hiring email, résumé link, and the roles you want. The about section has a TODO box on purpose. Counts of employers, followers, and clients were removed rather than repeated without a source.
 - Real titles and years on the gallery pieces in `data/gallery.json`.
 - **MeatDAO** (`https://meat-dao-uplink.vercel.app`) is live, but `github.com/Benotos/meat-dao-uplink` is not a public repo. The card does not claim a stack. Add `repoUrl` when the repo is public.
 - **SHADE** links `https://shade-gateway.vercel.app` in its README. Vercel returned `DEPLOYMENT_PAUSED`, so the card has no live button.
 - **UK Peptides** references `ukpeptides-domain.vercel.app`, which returned 404.
 - **Just Buy It Hub** has GitHub Pages turned on, but `https://benotos.github.io/just-buy-it-hub/` returned 404 because the file is not named `index.html`.
-- Older custom domains (dichi.fun, cwatsol.fun, and the others on the previous homepage) are not linked. They were not homepage fields, GitHub Pages URLs, or `vercel.app` URLs inside those repos. Add `liveUrl` yourself after you confirm one.
+- `pengsol.fun` loads as “$PENG — The Penguin on Solana”, and there is no matching public repo, so it has no card.
+- The résumé header says `www.veylor.com`. That host is a German watchmaking house, so it is not linked. The portfolio on the résumé is `veylor.fun`.
 
-These public repos were left out as throwaways: `gemini-backend`, the `Benotos` profile repo, and this `VEYLOR-STUDIO` repo. `project` is included because it is a NEURALCHAIN interface, not an empty starter.
+Hiring email is benotosben@gmail.com. The résumé file is `resume.pdf`.
+
+These public repos were left out as throwaways: `gemini-backend` and the `Benotos` profile repo. `project` is included because it is a NEURALCHAIN interface, not an empty starter. This studio repo is included because the résumé lists Veylor Studio at veylor.fun.
 
 ## What a card is allowed to say
 

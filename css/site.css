@@ -472,6 +472,24 @@ code {
 
 .about-grid { display: grid; gap: 1rem; }
 .prose p { margin: 0 0 0.9rem; color: var(--cream-dim); max-width: 42rem; }
+.prose ul:not(.pills) { margin: 0 0 1rem; padding-left: 1.15rem; color: var(--cream-dim); max-width: 42rem; }
+.prose li { margin: 0.35rem 0; }
+.role-line {
+  margin: 0 0 0.8rem;
+  color: var(--acid);
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+.skill-label {
+  margin: 0.8rem 0 0.4rem;
+  color: var(--muted);
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+}
+.todo a { color: var(--acid); }
+.prose .pills { margin-bottom: 0.4rem; }
 .status {
   display: flex;
   flex-wrap: wrap;

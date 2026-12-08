@@ -108,6 +108,23 @@
     "fork": false
   },
   {
+    "id": "veylor-studio",
+    "name": "Veylor Studio",
+    "summary": "Personal portfolio showcasing development and design work. The r\u00e9sum\u00e9 lists it at veylor.fun. This repository is the site.",
+    "category": "product",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "updated": "2026-11",
+    "repoUrl": "https://github.com/Benotos/VEYLOR-STUDIO",
+    "liveUrl": "https://veylor.fun",
+    "preview": "images/projects/veylor-studio.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
     "id": "sold-fun",
     "name": "SOLD.FUN",
     "summary": "Simulated daily exit-timing game on generated pump.fun-style charts. Vite, React, TypeScript, and canvas charts, with Vercel functions. The README also uses Upstash Redis.",
@@ -369,8 +386,8 @@
     ],
     "updated": "2026-04",
     "repoUrl": "https://github.com/Benotos/-DICHI",
-    "liveUrl": null,
-    "preview": "images/projects/dichi.svg",
+    "liveUrl": "https://dichi.fun",
+    "preview": "images/projects/dichi.jpg",
     "featured": false,
     "fork": false
   },
@@ -384,8 +401,8 @@
     ],
     "updated": "2026-02",
     "repoUrl": "https://github.com/Benotos/andy-on-solana",
-    "liveUrl": null,
-    "preview": "images/projects/andy-on-solana.svg",
+    "liveUrl": "https://andysol.org",
+    "preview": "images/projects/andy-on-solana.jpg",
     "featured": false,
     "fork": false
   },
@@ -415,8 +432,8 @@
     ],
     "updated": "2026-05",
     "repoUrl": "https://github.com/Benotos/DONKE",
-    "liveUrl": null,
-    "preview": "images/projects/donke.svg",
+    "liveUrl": "https://donkesol.com",
+    "preview": "images/projects/donke.jpg",
     "featured": false,
     "fork": false
   },
@@ -447,8 +464,8 @@
     ],
     "updated": "2026-03",
     "repoUrl": "https://github.com/Benotos/cwat-site",
-    "liveUrl": null,
-    "preview": "images/projects/cwat-site.svg",
+    "liveUrl": "https://cwatsol.fun",
+    "preview": "images/projects/cwat-site.jpg",
     "featured": false,
     "fork": false
   },
@@ -526,8 +543,8 @@
     ],
     "updated": "2026-03",
     "repoUrl": "https://github.com/Benotos/neet",
-    "liveUrl": null,
-    "preview": "images/projects/neet.svg",
+    "liveUrl": "https://firesol.org",
+    "preview": "images/projects/neet.jpg",
     "featured": false,
     "fork": false
   },
@@ -542,8 +559,8 @@
     ],
     "updated": "2026-02",
     "repoUrl": "https://github.com/Benotos/trust-protocol",
-    "liveUrl": null,
-    "preview": "images/projects/trust-protocol.svg",
+    "liveUrl": "https://trust-solana.com",
+    "preview": "images/projects/trust-protocol.jpg",
     "featured": false,
     "fork": false
   }
