@@ -1,0 +1,587 @@
+[
+  {
+    "id": "shade-gateway",
+    "name": "SHADE",
+    "summary": "Private AI gateway in Next.js: models billed per request in SOL, with chat, docs, and pricing routes. Supabase and libSQL are in the app.",
+    "note": "Archived. The README links https://shade-gateway.vercel.app, which returned Vercel DEPLOYMENT_PAUSED.",
+    "category": "product",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Solana"
+    ],
+    "updated": "2026-11",
+    "repoUrl": "https://github.com/Benotos/shade-gateway",
+    "liveUrl": null,
+    "preview": "images/projects/shade-gateway.svg",
+    "featured": true,
+    "fork": false,
+    "status": "archived"
+  },
+  {
+    "id": "poser",
+    "name": "POSER",
+    "summary": "Paper-trades live pump.fun coins with a daily fake-SOL balance and six AI bots in the same league. Next.js, Supabase, and Solana wallet sign-in; prices come from the bonding curve.",
+    "category": "product",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Solana"
+    ],
+    "updated": "2026-10",
+    "repoUrl": "https://github.com/Benotos/poser",
+    "liveUrl": null,
+    "preview": "images/projects/poser.svg",
+    "featured": true,
+    "fork": false
+  },
+  {
+    "id": "kaiju-city",
+    "name": "Stomp City",
+    "summary": "Browser 3D city for a Solana token: buys add wallet-tagged towers and sells make a kaiju flatten one. Next.js and React Three Fiber, with demo mode and an optional PumpPortal relay.",
+    "category": "product",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Three.js",
+      "Solana"
+    ],
+    "updated": "2026-11",
+    "repoUrl": "https://github.com/Benotos/kaiju-city",
+    "liveUrl": null,
+    "preview": "images/projects/kaiju-city.svg",
+    "featured": true,
+    "fork": false
+  },
+  {
+    "id": "early-fun",
+    "name": "EARLY.FUN",
+    "summary": "Daily boards for pump.fun migrations, ranking best entry and biggest SOL loss. Vite and React on the front; the README wires Helius and Upstash, and the package also uses libSQL.",
+    "category": "product",
+    "stack": [
+      "Vite",
+      "React",
+      "TypeScript",
+      "Solana"
+    ],
+    "updated": "2026-10",
+    "repoUrl": "https://github.com/Benotos/early-fun",
+    "liveUrl": null,
+    "preview": "images/projects/early-fun.svg",
+    "featured": true,
+    "fork": false
+  },
+  {
+    "id": "givefun",
+    "name": "Give.fun",
+    "summary": "Charity memecoin launchpad on pump.fun. The README says there is no custom contract and creator fees pay the charity wallet. Next.js, the pump SDK, Supabase, Postgres, and Upstash.",
+    "category": "product",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Solana",
+      "Supabase"
+    ],
+    "updated": "2026-10",
+    "repoUrl": "https://github.com/Benotos/givefun",
+    "liveUrl": null,
+    "preview": "images/projects/givefun.svg",
+    "featured": true,
+    "fork": false
+  },
+  {
+    "id": "buildvote",
+    "name": "Build.vote",
+    "summary": "Holders vote on what an AI agent builds next. Static pages plus vote, round, and token API routes, rewritten by the Python generator in the repo.",
+    "category": "product",
+    "stack": [
+      "HTML",
+      "JavaScript",
+      "Python"
+    ],
+    "updated": "2026-10",
+    "repoUrl": "https://github.com/Benotos/buildvote",
+    "liveUrl": null,
+    "preview": "images/projects/buildvote.svg",
+    "featured": true,
+    "fork": false
+  },
+  {
+    "id": "veylor-studio",
+    "name": "Veylor Studio",
+    "summary": "Personal portfolio showcasing development and design work. The r\u00e9sum\u00e9 lists it at veylor.fun. This repository is the site.",
+    "category": "product",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "updated": "2026-11",
+    "repoUrl": "https://github.com/Benotos/VEYLOR-STUDIO",
+    "liveUrl": "https://veylor.fun",
+    "preview": "images/projects/veylor-studio.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "sold-fun",
+    "name": "SOLD.FUN",
+    "summary": "Simulated daily exit-timing game on generated pump.fun-style charts. Vite, React, TypeScript, and canvas charts, with Vercel functions. The README also uses Upstash Redis.",
+    "category": "product",
+    "stack": [
+      "Vite",
+      "React",
+      "TypeScript"
+    ],
+    "updated": "2026-10",
+    "repoUrl": "https://github.com/Benotos/sold-fun",
+    "liveUrl": null,
+    "preview": "images/projects/sold-fun.svg",
+    "featured": false,
+    "fork": false,
+    "status": "archived",
+    "note": "Archived deployment. index.html references https://sold-fun.vercel.app, which returned Vercel DEPLOYMENT_PAUSED."
+  },
+  {
+    "id": "swipe-fun",
+    "name": "SWIPE.FUN",
+    "summary": "Next.js storefront prototype for digital gift cards priced in SOL, with catalog, checkout, and order pages. The README says checkout stays in demo mode.",
+    "category": "product",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind",
+      "GSAP"
+    ],
+    "updated": "2026-11",
+    "repoUrl": "https://github.com/Benotos/swipe-fun",
+    "liveUrl": null,
+    "preview": "images/projects/swipe-fun.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "baserugdetector",
+    "name": "Base Rug Detector",
+    "summary": "Next.js page that checks a token with the GoPlus security API on Base and can send a payable reportRug transaction through viem.",
+    "category": "product",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "viem",
+      "Base"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/baserugdetector",
+    "liveUrl": null,
+    "preview": "images/projects/baserugdetector.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "cmc-regime-switch",
+    "name": "CMC Regime Switch",
+    "summary": "Python skill and backtest that reads CoinMarketCap Fear & Greed plus price trend and sets RISK_ON, NEUTRAL, or RISK_OFF. Built for BNB Hack Track 2.",
+    "category": "product",
+    "stack": [
+      "Python",
+      "CoinMarketCap"
+    ],
+    "updated": "2026-06",
+    "repoUrl": "https://github.com/Benotos/cmc-regime-switch",
+    "liveUrl": null,
+    "preview": "images/projects/cmc-regime-switch.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "nothing-agent",
+    "name": "Nothing Agent",
+    "summary": "Multi-page site for $NAGNT with a manifesto, docs, and a terminal, plus a Gemini API route.",
+    "category": "product",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Gemini"
+    ],
+    "updated": "2026-02",
+    "repoUrl": "https://github.com/Benotos/NOTHING-AGENT",
+    "liveUrl": "https://nothing-agent.vercel.app",
+    "preview": "images/projects/nothing-agent.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "degenai",
+    "name": "DEGEN_AI",
+    "summary": "Command-center site with audit, data, and terminal pages, plus a Gemini API route. The pages read Solana pairs from Dexscreener and GeckoTerminal.",
+    "category": "product",
+    "stack": [
+      "HTML",
+      "JavaScript",
+      "Gemini",
+      "Solana"
+    ],
+    "updated": "2026-02",
+    "repoUrl": "https://github.com/Benotos/DEGENAI",
+    "liveUrl": null,
+    "preview": "images/projects/degenai.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "luxe",
+    "name": "Lobster Luxe",
+    "summary": "Multi-page site with a dashboard, tasks, terminal, and whitepaper, plus a Gemini API route. The repo has a Vercel project file and no public URL.",
+    "category": "product",
+    "stack": [
+      "HTML",
+      "JavaScript",
+      "Gemini"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/LUXE",
+    "liveUrl": null,
+    "preview": "images/projects/luxe.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "neuralchain",
+    "name": "NEURALCHAIN",
+    "summary": "React, Three.js, and Supabase interface with a terminal, proposals, and a council view. The hero in the repo calls it a blockchain run by neural AI. The GitHub repo is named project.",
+    "category": "product",
+    "stack": [
+      "Vite",
+      "React",
+      "Three.js",
+      "Supabase"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/project",
+    "liveUrl": null,
+    "preview": "images/projects/neuralchain.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "pixelforge-agent",
+    "name": "PixelForge",
+    "summary": "Autonomous agent identity for the AIBTC network: soul file, Claude boot config, daemon state, and memory. No application server is in the repo.",
+    "category": "agent",
+    "stack": [
+      "AIBTC",
+      "Stacks"
+    ],
+    "updated": "2026-04",
+    "repoUrl": "https://github.com/Benotos/pixelforge-agent",
+    "liveUrl": null,
+    "preview": "images/projects/pixelforge-agent.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "loop-starter-kit",
+    "name": "Loop Starter Kit",
+    "summary": "Forked starter kit for a Bitcoin-native autonomous agent loop on AIBTC, compatible with Claude Code and OpenClaw, with skills and a multi-phase cycle.",
+    "category": "agent",
+    "stack": [
+      "AIBTC",
+      "Claude"
+    ],
+    "updated": "2026-04",
+    "repoUrl": "https://github.com/Benotos/loop-starter-kit",
+    "liveUrl": null,
+    "preview": "images/projects/loop-starter-kit.svg",
+    "featured": false,
+    "fork": true
+  },
+  {
+    "id": "peptonic-labs",
+    "name": "Peptonic Labs",
+    "summary": "Storefront for Peptonic Labs research compounds, with a catalog page and Vercel Analytics.",
+    "category": "store",
+    "stack": [
+      "HTML",
+      "Vercel"
+    ],
+    "updated": "2026-11",
+    "repoUrl": "https://github.com/Benotos/PEPTONIC-LABS",
+    "liveUrl": "https://peptonic-labs.vercel.app/",
+    "preview": "images/projects/peptonic-labs.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "axiom-labs",
+    "name": "Axiom Labs",
+    "summary": "Storefront for Axiom Labs research compounds, with a store page. Nodemailer is the dependency in package.json.",
+    "category": "store",
+    "stack": [
+      "HTML",
+      "Node"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/Axiom-Labs",
+    "liveUrl": "https://axiom-labs-inky.vercel.app/",
+    "preview": "images/projects/axiom-labs.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "uk-peps",
+    "name": "UK Peptides",
+    "summary": "Storefront for UK Peptides research compounds, with a catalog page.",
+    "note": "Archived. The repo references ukpeptides-domain.vercel.app, which returned 404.",
+    "category": "store",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-07",
+    "repoUrl": "https://github.com/Benotos/UK-PEPS",
+    "liveUrl": null,
+    "preview": "images/projects/uk-peps.svg",
+    "featured": false,
+    "fork": false,
+    "status": "archived"
+  },
+  {
+    "id": "just-buy-it-hub",
+    "name": "Just Buy It Hub",
+    "summary": "Single HTML shop that lists social accounts for sale, with product cards and a cart section.",
+    "note": "Archived. GitHub Pages is enabled, but https://benotos.github.io/just-buy-it-hub/ returned 404 because the file is not named index.html.",
+    "category": "store",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "updated": "2025-11",
+    "repoUrl": "https://github.com/Benotos/just-buy-it-hub",
+    "liveUrl": null,
+    "preview": "images/projects/just-buy-it-hub.svg",
+    "featured": false,
+    "fork": false,
+    "status": "archived"
+  },
+  {
+    "id": "meat-dao",
+    "name": "MeatDAO",
+    "summary": "Live site titled MeatDAO | Federal Meat Reserve.",
+    "note": "TODO: add the GitHub repo. meat-dao-uplink is not a public repository under Benotos, so this card does not claim a stack.",
+    "category": "launch",
+    "stack": [],
+    "updated": "TODO",
+    "repoUrl": null,
+    "liveUrl": "https://meat-dao-uplink.vercel.app",
+    "preview": "images/projects/meat-dao.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "dichi",
+    "name": "DICHI",
+    "summary": "Multi-page Solana site for DICHI, with roadmap, tokenomics, whitepaper, memes, and a traits folder.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-04",
+    "repoUrl": "https://github.com/Benotos/-DICHI",
+    "liveUrl": "https://dichi.fun",
+    "preview": "images/projects/dichi.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "andy-on-solana",
+    "name": "$ANDY",
+    "summary": "Multi-page Solana site for $ANDY, with about, roadmap, and tokenomics pages.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-02",
+    "repoUrl": "https://github.com/Benotos/andy-on-solana",
+    "liveUrl": "https://andysol.org",
+    "preview": "images/projects/andy-on-solana.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "antiwork",
+    "name": "$ANTIWORK",
+    "summary": "Multi-page site for $ANTIWORK, with a breakroom and a roadmap. The page links a pump.fun coin and Raydium.",
+    "category": "launch",
+    "stack": [
+      "HTML",
+      "Tailwind"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/ANTIWORK",
+    "liveUrl": null,
+    "preview": "images/projects/antiwork.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "donke",
+    "name": "$DONKE",
+    "summary": "Multi-page Solana site for $DONKE, with about, how to buy, and roadmap pages.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-05",
+    "repoUrl": "https://github.com/Benotos/DONKE",
+    "liveUrl": "https://donkesol.com",
+    "preview": "images/projects/donke.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "mogged",
+    "name": "$MOGGED",
+    "summary": "Multi-page Solana site for $MOGGED, with community, roadmap, and tokenomics pages.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/MOGGED",
+    "liveUrl": null,
+    "preview": "images/projects/mogged.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "cwat-site",
+    "name": "$CWAT",
+    "summary": "Multi-page Solana site for $CWAT, with a PFP builder, a WebGL canvas, roadmap, tokenomics, and a whitepaper.",
+    "category": "launch",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/cwat-site",
+    "liveUrl": "https://cwatsol.fun",
+    "preview": "images/projects/cwat-site.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "cwat-website",
+    "name": "$CWAT Next",
+    "summary": "Next.js components for a $CWAT hero and tokenomics block, using Framer Motion and Tailwind. The home route is still the create-next-app starter.",
+    "category": "launch",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind",
+      "Framer Motion"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/cwat-website",
+    "liveUrl": null,
+    "preview": "images/projects/cwat-website.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "lobsterfied",
+    "name": "$LOBSTER",
+    "summary": "Single-page Solana site for $LOBSTER. The page links pump.fun and embeds a Dexscreener chart.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/lobsterfied",
+    "liveUrl": null,
+    "preview": "images/projects/lobsterfied.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "rtm-website",
+    "name": "Return to Memes",
+    "summary": "Multi-page site with buy and tokenomics pages and a large set of meme images. The buy page links a Solana Dexscreener pair.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/RTM-WEBSITE",
+    "liveUrl": null,
+    "preview": "images/projects/rtm-website.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "toot",
+    "name": "$TOOT",
+    "summary": "Multi-page site for $TOOT, with how to buy, tokenomics, and a toot-booth page.",
+    "category": "launch",
+    "stack": [
+      "HTML"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/TOOT",
+    "liveUrl": null,
+    "preview": "images/projects/toot.svg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "neet",
+    "name": "$FIRE",
+    "summary": "Solana site for $FIRE in the neet repo, themed on the FIRE movement, with pump.fun and Dexscreener links.",
+    "category": "launch",
+    "stack": [
+      "HTML",
+      "Solana"
+    ],
+    "updated": "2026-03",
+    "repoUrl": "https://github.com/Benotos/neet",
+    "liveUrl": "https://firesol.org",
+    "preview": "images/projects/neet.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "trust-protocol",
+    "name": "$TRUST",
+    "summary": "Site for $TRUST with manifesto and portal pages. The page links a Solana Dexscreener pair.",
+    "category": "launch",
+    "stack": [
+      "HTML",
+      "Solana"
+    ],
+    "updated": "2026-02",
+    "repoUrl": "https://github.com/Benotos/trust-protocol",
+    "liveUrl": "https://trust-solana.com",
+    "preview": "images/projects/trust-protocol.jpg",
+    "featured": false,
+    "fork": false
+  },
+  {
+    "id": "pengsol",
+    "name": "$PENG",
+    "summary": "Solana site titled $PENG \u2014 The Penguin on Solana. It was on the previous homepage and still loads. No public GitHub repo under Benotos matches it.",
+    "note": "TODO: add the repository link.",
+    "category": "launch",
+    "stack": [],
+    "updated": "TODO",
+    "repoUrl": null,
+    "liveUrl": "https://pengsol.fun",
+    "preview": "images/projects/pengsol.jpg",
+    "featured": false,
+    "fork": false,
+    "status": "live"
+  }
+]
