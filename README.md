@@ -53,6 +53,8 @@ The gallery is a masonry grid. Click a piece to open the lightbox. Arrow keys mo
 
 Titles that still say `TODO` are labels from the previous site, not final names.
 
+Artwork harvested from the other public repos lives in `images/art/display` (what the page loads) and `images/art/originals` (the files as they were in those repos). Each gallery row’s `meta` names the source path. Peptide product photos, charts, and favicons were not treated as artwork.
+
 ## TODOs still open
 
 - Real titles and years on the gallery pieces in `data/gallery.json`.

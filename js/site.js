@@ -1,4 +1,5 @@
 (function () {
+  document.documentElement.classList.add("js");
   var state = {
     projects: [],
     gallery: [],
@@ -53,7 +54,7 @@
     var live = safeUrl(project.liveUrl);
     var html = "";
     if (repo) html += "<a href=\"" + esc(repo) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Repository</a>";
-    if (live) html += "<a href=\"" + esc(live) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Live site</a>";
+    if (live && project.status !== "archived") html += "<a href=\"" + esc(live) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Live site</a>";
     return html;
   }
 
@@ -66,10 +67,11 @@
       ? "<img src=\"" + esc(preview) + "\" alt=\"\" loading=\"lazy\" width=\"1200\" height=\"750\">"
       : "";
     var mediaWrap = href
-      ? "<a class=\"card-media\" href=\"" + esc(href) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + media + "</a>"
+      ? "<a class=\"card-media\" href=\"" + esc(href) + "\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"" + esc(project.name) + " preview\">" + media + "</a>"
       : "<div class=\"card-media\">" + media + "</div>";
     var badges = "<span>" + esc(labels[project.category] || project.category || "Work") + "</span>";
     var right = "<span>" + esc(project.updated || "") + "</span>";
+    if (project.status === "archived") right = "<span class=\"badge badge-arch\">ARCHIVED</span>" + right;
     if (project.fork) right = "<span class=\"badge badge-violet\">FORK</span>" + right;
     return (
       "<article class=\"card\">" +
@@ -98,6 +100,37 @@
     });
   }
 
+  function renderReel() {
+    var root = document.getElementById("reel");
+    if (!root) return;
+    var picks = state.projects.filter(function (project) {
+      return project.preview && project.status !== "archived" && (project.featured || safeUrl(project.liveUrl));
+    }).slice(0, 12);
+    var cards = picks.map(function (project) {
+      var href = safeUrl(project.liveUrl) || safeUrl(project.repoUrl) || "#projects";
+      return (
+        "<a class=\"reel-card\" href=\"" + esc(href) + "\"" + (href.indexOf("http") === 0 ? " target=\"_blank\" rel=\"noopener noreferrer\"" : "") + ">" +
+          "<img src=\"" + esc(asset(project.preview)) + "\" alt=\"" + esc(project.name) + " preview\" width=\"640\" height=\"400\" loading=\"lazy\" decoding=\"async\">" +
+          "<span>" + esc(project.name) + "</span>" +
+        "</a>"
+      );
+    }).join("");
+    root.innerHTML = "<div class=\"reel-track\"><div class=\"reel-set\">" + cards + "</div><div class=\"reel-set\" aria-hidden=\"true\" inert>" + cards + "</div></div>";
+  }
+
+  function renderGalleryFilters() {
+    var bar = document.getElementById("gallery-filters");
+    if (!bar) return;
+    var groups = ["All"];
+    state.gallery.forEach(function (piece) {
+      var group = piece.group || "Studio";
+      if (groups.indexOf(group) === -1) groups.push(group);
+    });
+    bar.innerHTML = groups.map(function (group, index) {
+      return "<button type=\"button\" data-gallery=\"" + esc(group) + "\" aria-pressed=\"" + (index === 0 ? "true" : "false") + "\">" + esc(group) + "</button>";
+    }).join("");
+  }
+
   function renderFeatured() {
     var root = document.getElementById("featured");
     var picks = state.projects.filter(function (project) { return project.featured; });
@@ -121,8 +154,8 @@
     root.innerHTML = state.gallery.map(function (piece, index) {
       var src = asset(piece.src);
       return (
-        "<button class=\"tile\" type=\"button\" data-art-index=\"" + index + "\">" +
-          "<img src=\"" + esc(src) + "\" alt=\"" + esc(piece.alt || piece.title || "Artwork") + "\" width=\"" + Number(piece.width || 1200) + "\" height=\"" + Number(piece.height || 1200) + "\" loading=\"lazy\">" +
+        "<button class=\"tile\" type=\"button\" data-art-index=\"" + index + "\" data-group=\"" + esc(piece.group || "Studio") + "\">" +
+          "<img src=\"" + esc(src) + "\" alt=\"" + esc(piece.alt || piece.title || "Artwork") + "\" width=\"" + Number(piece.width || 1200) + "\" height=\"" + Number(piece.height || 1200) + "\" loading=\"lazy\" decoding=\"async\">" +
           "<span class=\"cap\"><span>" + esc(piece.title || "Untitled") + "</span><small>" + pad(index + 1) + "</small></span>" +
         "</button>"
       );
@@ -162,6 +195,42 @@
     renderArt();
   }
 
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  function bindTilt(root) {
+    if (!finePointer || reducedMotion) return;
+    root.querySelectorAll(".card, .tile").forEach(function (el) {
+      if (el.getAttribute("data-tilt")) return;
+      el.setAttribute("data-tilt", "1");
+      el.addEventListener("pointermove", function (event) {
+        var rect = el.getBoundingClientRect();
+        var x = (event.clientX - rect.left) / rect.width - 0.5;
+        var y = (event.clientY - rect.top) / rect.height - 0.5;
+        el.style.transform = "rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg)";
+      });
+      el.addEventListener("pointerleave", function () {
+        el.style.transform = "";
+      });
+    });
+  }
+
+  function bindReveal() {
+    var nodes = document.querySelectorAll(".reveal");
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      nodes.forEach(function (node) { node.classList.add("is-in"); });
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0, rootMargin: "0px 0px -8% 0px" });
+    nodes.forEach(function (node) { observer.observe(node); });
+  }
+
   function bindChrome() {
     var toggle = document.getElementById("nav-toggle");
     var panel = document.getElementById("nav-panel");
@@ -191,6 +260,61 @@
     document.getElementById("search").addEventListener("input", function (event) {
       state.query = event.target.value;
       renderProjects();
+      bindTilt(document.getElementById("project-grid"));
+    });
+
+    var galleryFilters = document.getElementById("gallery-filters");
+    if (galleryFilters) {
+      galleryFilters.addEventListener("click", function (event) {
+        var button = event.target.closest("button[data-gallery]");
+        if (!button) return;
+        var group = button.getAttribute("data-gallery");
+        galleryFilters.querySelectorAll("button").forEach(function (el) {
+          el.setAttribute("aria-pressed", el === button ? "true" : "false");
+        });
+        document.querySelectorAll("#gallery-grid .tile").forEach(function (tile) {
+          tile.hidden = group !== "All" && tile.getAttribute("data-group") !== group;
+        });
+      });
+    }
+
+    var hero = document.querySelector(".hero");
+    if (hero && finePointer && !reducedMotion) {
+      hero.addEventListener("pointermove", function (event) {
+        var rect = hero.getBoundingClientRect();
+        hero.style.setProperty("--mx", (event.clientX - rect.left) + "px");
+        hero.style.setProperty("--my", (event.clientY - rect.top) + "px");
+      });
+    }
+
+    var wordmark = document.querySelector(".wordmark");
+    var egg = document.getElementById("egg");
+    var eggClicks = 0;
+    if (wordmark && egg) {
+      wordmark.addEventListener("click", function (event) {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        if (wordmark.getAttribute("href") === "#top" && window.scrollY < 40) {
+          eggClicks += 1;
+          if (eggClicks >= 4) {
+            eggClicks = 0;
+            document.body.classList.add("egg");
+            egg.hidden = false;
+            window.setTimeout(function () { egg.hidden = true; }, reducedMotion ? 1600 : 2600);
+          }
+        }
+      });
+    }
+
+    var swipeX = null;
+    dialog.addEventListener("pointerdown", function (event) {
+      if (event.target.closest("button")) return;
+      swipeX = event.clientX;
+    });
+    dialog.addEventListener("pointerup", function (event) {
+      if (swipeX == null) return;
+      var delta = event.clientX - swipeX;
+      swipeX = null;
+      if (Math.abs(delta) > 48) stepArt(delta < 0 ? 1 : -1);
     });
 
     document.getElementById("lightbox-close").addEventListener("click", function () { dialog.close(); });
@@ -249,9 +373,13 @@
     state.projects = payload[0];
     state.gallery = payload[1];
     counts();
+    renderReel();
     renderFeatured();
     renderProjects();
     renderGallery();
+    renderGalleryFilters();
+    bindTilt(document);
+    bindReveal();
   }).catch(function () {
     document.getElementById("featured").innerHTML = "<p class=\"empty\">The project index could not be loaded. Check data/projects.json.</p>";
     document.getElementById("gallery-grid").innerHTML = "<p class=\"empty\">The gallery could not be loaded. Check data/gallery.json.</p>";

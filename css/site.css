@@ -281,7 +281,7 @@ h2 {
   border: 1px solid var(--line);
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
-.card:hover { border-color: rgba(200, 241, 53, 0.55); transform: translateY(-2px); }
+.card:hover { border-color: rgba(200, 241, 53, 0.55); }
 .card-media {
   position: relative;
   display: block;
@@ -297,7 +297,7 @@ h2 {
   object-fit: cover;
   transition: transform 0.45s ease;
 }
-.card:hover .card-media img { transform: scale(1.04); }
+.card:hover .card-media img { transform: scale(1.08); }
 .card-body { display: flex; flex-direction: column; gap: 0.55rem; padding: 0.9rem 0.9rem 1rem; flex: 1; }
 .meta-row, .card-links {
   display: flex;
@@ -640,10 +640,86 @@ dialog::backdrop { background: rgba(5, 5, 5, 0.9); }
   .wrap { width: min(var(--max), calc(100% - 4rem)); }
 }
 
+.hero { position: relative; }
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(440px circle at var(--mx, 78%) var(--my, 28%), rgba(200, 241, 53, 0.16), transparent 60%);
+  z-index: 0;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.display .outline { transition: color 0.25s ease, -webkit-text-stroke 0.25s ease; }
+.display:hover .outline,
+body.egg .display .outline {
+  color: var(--acid);
+  -webkit-text-stroke: 0;
+}
+
+.reel {
+  display: flex;
+  gap: 0.8rem;
+  overflow: hidden;
+  margin: 0.2rem 0 0.4rem;
+  padding: 0.4rem 0 0.2rem;
+}
+.reel-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 46s linear infinite;
+}
+.reel-set { display: flex; gap: 0.8rem; padding-right: 0.8rem; }
+.reel:hover .reel-track { animation-play-state: paused; }
+.reel-card {
+  position: relative;
+  flex: 0 0 280px;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  background: #111;
+}
+.reel-card img { width: 100%; height: 168px; object-fit: cover; }
+.reel-card span {
+  position: absolute;
+  left: 0.55rem;
+  bottom: 0.45rem;
+  padding: 0.15rem 0.4rem;
+  background: rgba(8, 8, 8, 0.78);
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+}
+.badge-arch { color: #111; background: #f0ece3; border-color: #f0ece3; }
+.grid, .bento, .masonry { perspective: 1200px; }
+.tile:hover img { transform: scale(1.06); }
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.js .reveal.is-in { opacity: 1; transform: none; }
+.egg {
+  position: fixed;
+  left: 50%;
+  bottom: 1.2rem;
+  transform: translateX(-50%);
+  z-index: 50;
+  margin: 0;
+  padding: 0.7rem 1rem;
+  background: var(--acid);
+  color: #111;
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
     animation: none !important;
     transition: none !important;
   }
+  .reel { overflow-x: auto; }
+  .js .reveal { opacity: 1; transform: none; }
 }

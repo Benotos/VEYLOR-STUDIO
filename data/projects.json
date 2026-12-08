@@ -3,7 +3,7 @@
     "id": "shade-gateway",
     "name": "SHADE",
     "summary": "Private AI gateway in Next.js: models billed per request in SOL, with chat, docs, and pricing routes. Supabase and libSQL are in the app.",
-    "note": "The README links https://shade-gateway.vercel.app. That deployment returned Vercel DEPLOYMENT_PAUSED when this index was checked, so it is not linked as live.",
+    "note": "Archived. The README links https://shade-gateway.vercel.app, which returned Vercel DEPLOYMENT_PAUSED.",
     "category": "product",
     "stack": [
       "Next.js",
@@ -16,7 +16,8 @@
     "liveUrl": null,
     "preview": "images/projects/shade-gateway.svg",
     "featured": true,
-    "fork": false
+    "fork": false,
+    "status": "archived"
   },
   {
     "id": "poser",
@@ -139,7 +140,9 @@
     "liveUrl": null,
     "preview": "images/projects/sold-fun.svg",
     "featured": false,
-    "fork": false
+    "fork": false,
+    "status": "archived",
+    "note": "Archived deployment. index.html references https://sold-fun.vercel.app, which returned Vercel DEPLOYMENT_PAUSED."
   },
   {
     "id": "swipe-fun",
@@ -332,7 +335,7 @@
     "id": "uk-peps",
     "name": "UK Peptides",
     "summary": "Storefront for UK Peptides research compounds, with a catalog page.",
-    "note": "The repo references ukpeptides-domain.vercel.app, which returned 404, so it is not linked as live.",
+    "note": "Archived. The repo references ukpeptides-domain.vercel.app, which returned 404.",
     "category": "store",
     "stack": [
       "HTML"
@@ -342,13 +345,14 @@
     "liveUrl": null,
     "preview": "images/projects/uk-peps.svg",
     "featured": false,
-    "fork": false
+    "fork": false,
+    "status": "archived"
   },
   {
     "id": "just-buy-it-hub",
     "name": "Just Buy It Hub",
     "summary": "Single HTML shop that lists social accounts for sale, with product cards and a cart section.",
-    "note": "GitHub Pages is enabled, but https://benotos.github.io/just-buy-it-hub/ returned 404. The only file is not named index.html.",
+    "note": "Archived. GitHub Pages is enabled, but https://benotos.github.io/just-buy-it-hub/ returned 404 because the file is not named index.html.",
     "category": "store",
     "stack": [
       "HTML",
@@ -360,7 +364,8 @@
     "liveUrl": null,
     "preview": "images/projects/just-buy-it-hub.svg",
     "featured": false,
-    "fork": false
+    "fork": false,
+    "status": "archived"
   },
   {
     "id": "meat-dao",
@@ -563,5 +568,20 @@
     "preview": "images/projects/trust-protocol.jpg",
     "featured": false,
     "fork": false
+  },
+  {
+    "id": "pengsol",
+    "name": "$PENG",
+    "summary": "Solana site titled $PENG \u2014 The Penguin on Solana. It was on the previous homepage and still loads. No public GitHub repo under Benotos matches it.",
+    "note": "TODO: add the repository link.",
+    "category": "launch",
+    "stack": [],
+    "updated": "TODO",
+    "repoUrl": null,
+    "liveUrl": "https://pengsol.fun",
+    "preview": "images/projects/pengsol.jpg",
+    "featured": false,
+    "fork": false,
+    "status": "live"
   }
 ]

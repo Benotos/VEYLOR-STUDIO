@@ -39,6 +39,7 @@
 
   <main id="top">
     <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div>
           <p class="kicker"><span>BENOTOS</span><span>FULL STACK · WEB3 · UI/UX</span></p>
@@ -53,7 +54,7 @@
         <div>
           <div class="hero-side">
             <figure class="portrait">
-              <img src="images/brand/benotos.jpg" alt="Illustrated portrait in a hoodie against a chart halo" width="512" height="512">
+              <img src="images/brand/benotos.jpg" alt="Illustrated portrait in a hoodie against a chart halo" width="512" height="512" fetchpriority="high">
               <figcaption>BENOTOS</figcaption>
             </figure>
             <figure class="portrait tilt">
@@ -88,7 +89,9 @@
       </div>
     </div>
 
-    <section id="work">
+    <div class="reel" id="reel" aria-label="Selected builds scrolling past"></div>
+
+    <section id="work" class="reveal">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -101,7 +104,7 @@
       </div>
     </section>
 
-    <section id="projects">
+    <section id="projects" class="reveal">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -125,15 +128,16 @@
       </div>
     </section>
 
-    <section id="gallery">
+    <section id="gallery" class="reveal">
       <div class="wrap">
         <div class="section-head">
           <div>
             <p class="eyebrow">03 — ART</p>
             <h2>GALLERY.</h2>
           </div>
-          <p class="section-note">Pieces already in the repo. Drop new files in <code>images/art</code> and add a row to <code>data/gallery.json</code>. Titles marked TODO still need real names.</p>
+          <p class="section-note">Studio pieces plus artwork pulled from the public repos. Original files are in <code>images/art/originals</code>. Drop a new file in <code>images/art</code> and add a row to <code>data/gallery.json</code>.</p>
         </div>
+        <div class="filters" id="gallery-filters" role="toolbar" aria-label="Filter artwork"></div>
         <div class="masonry" id="gallery-grid"></div>
       </div>
     </section>
@@ -347,6 +351,7 @@
     </section>
   </main>
 
+  <p class="egg" id="egg" hidden>The lime still bites.</p>
   <footer>
     <p>© 2026 VEYLOR STUDIO</p>
     <p><a href="dev.html">Projects</a> · <a href="art.html">Gallery</a></p>
