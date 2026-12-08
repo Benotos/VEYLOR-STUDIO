@@ -1,5 +1,221 @@
 [
   {
+    "src": "images/art/display/peng-banner.jpg",
+    "alt": "Wide banner of two penguins on the ice beside PENG lettering and a North Pole sign",
+    "title": "$PENG banner",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "$PENG",
+    "width": 1800,
+    "height": 600,
+    "wide": true,
+    "feature": true,
+    "original": "images/art/originals/commissions/peng-banner.png"
+  },
+  {
+    "src": "images/art/display/pepe-bear-helicopter.jpg",
+    "alt": "Yellow Pepe bear hanging from a helicopter skid above the word BUY!",
+    "title": "BUY!",
+    "meta": "Sent by Benotos, outside GitHub",
+    "wide": false,
+    "width": 1800,
+    "height": 1800,
+    "group": "Pepe Bear",
+    "feature": true,
+    "original": "images/art/originals/commissions/pepe-bear-helicopter.png"
+  },
+  {
+    "src": "images/art/display/pepe-bear-photocopier.jpg",
+    "alt": "Yellow Pepe bear sitting in a photocopier that is printing SOLANA'S NUMBER #1",
+    "title": "Solana's Number #1",
+    "meta": "Sent by Benotos, outside GitHub",
+    "wide": false,
+    "width": 1800,
+    "height": 1800,
+    "group": "Pepe Bear",
+    "feature": false,
+    "original": "images/art/originals/commissions/pepe-bear-photocopier.png"
+  },
+  {
+    "src": "images/art/display/pepe-bear-lambo.jpg",
+    "alt": "Yellow Pepe bear driving a green Lamborghini at sunset",
+    "title": "Green Lambo",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Pepe Bear",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/pepe-bear-lambo.png"
+  },
+  {
+    "src": "images/art/display/pepe-bear-red-carpet.jpg",
+    "alt": "Yellow Pepe bear stepping out of a white limousine onto a red carpet",
+    "title": "Red carpet",
+    "meta": "Sent by Benotos, outside GitHub",
+    "wide": false,
+    "width": 1800,
+    "height": 1800,
+    "group": "Pepe Bear",
+    "feature": false,
+    "original": "images/art/originals/commissions/pepe-bear-red-carpet.png"
+  },
+  {
+    "src": "images/art/display/pepe-bear-pfp.jpg",
+    "alt": "Close portrait of a yellow Pepe bear on a green background",
+    "title": "Pepe bear portrait",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Pepe Bear",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/pepe-bear-pfp.png"
+  },
+  {
+    "src": "images/art/display/mino-buying.jpg",
+    "alt": "Monkey with a hoe in a farm field under storm clouds that read The World Right Now and Me Buying Mino",
+    "title": "Me Buying Mino",
+    "meta": "Sent by Benotos, outside GitHub",
+    "wide": false,
+    "width": 1800,
+    "height": 1800,
+    "group": "Mino",
+    "feature": true,
+    "original": "images/art/originals/commissions/mino-buying.png"
+  },
+  {
+    "src": "images/art/display/pepe-sith.jpg",
+    "alt": "Pepe in a grey hooded robe raising a hand toward a tall green candle",
+    "title": "Pepe Sith",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Pepe",
+    "width": 1079,
+    "height": 1080,
+    "wide": false,
+    "feature": true,
+    "original": "images/art/originals/commissions/pepe-sith.jpg"
+  },
+  {
+    "src": "images/art/display/frenchie-logo.jpg",
+    "alt": "French bulldog in an orange collar peeking through a purple ring",
+    "title": "Frenchie logo",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Frenchie",
+    "width": 1280,
+    "height": 1280,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/frenchie-logo.png"
+  },
+  {
+    "src": "images/art/display/frog-confetti.jpg",
+    "alt": "Green frog sitting in the grass with a party hat, tongue out, and confetti",
+    "title": "Frog with confetti",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Commissions",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/frog-confetti.png"
+  },
+  {
+    "src": "images/art/display/dodo-ernest.jpg",
+    "alt": "Dodo in a blue ERNEST cap and VR headset, tagged READY PLAYER ONE",
+    "title": "Ernest",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-ernest.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-nasa.jpg",
+    "alt": "Red dodo in a NASA cap and yellow goggles, balancing a potato, tagged THE MARTIAN",
+    "title": "NASA",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-nasa.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-marx.jpg",
+    "alt": "Red dodo in a MARX cap with a chain through its beak, tagged COMMUNIST MANIFESTO",
+    "title": "Marx",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-marx.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-holly.jpg",
+    "alt": "Pale dodo in a HOLLY cap, tagged THE BONE CLOCKS",
+    "title": "Holly",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-holly.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-kvothe.jpg",
+    "alt": "Silver dodo in a KVOTHE cap holding a metal bucket, tagged NAME OF THE WIND",
+    "title": "Kvothe",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-kvothe.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-stephenson.jpg",
+    "alt": "Blue faceted dodo in a STEPHENSON cap with diamond eyes, tagged THE DIAMOND AGE",
+    "title": "Stephenson",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-stephenson.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-choose.jpg",
+    "alt": "Green dodo in a tie-dye CHOOSE beanie with a syringe at its beak, tagged TRAINSPOTTING",
+    "title": "Choose",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-choose.jpg"
+  },
+  {
+    "src": "images/art/display/dodo-ishmael.jpg",
+    "alt": "Blue dodo in an ISHMAEL beanie with rope in its beak, tagged MOBY DICK",
+    "title": "Ishmael",
+    "meta": "Sent by Benotos, outside GitHub",
+    "group": "Dodo",
+    "width": 1800,
+    "height": 1800,
+    "wide": false,
+    "feature": false,
+    "original": "images/art/originals/commissions/dodo-ishmael.jpg"
+  },
+  {
     "src": "images/art/display/ronke-banner.jpg",
     "alt": "Wide orange banner of a raccoon hugging a Solana logo beside $RONKE lettering",
     "title": "$RONKE banner",
@@ -770,16 +986,6 @@
     "group": "Studio"
   },
   {
-    "src": "images/art/meme6.jpg",
-    "alt": "Story piece from the studio archive",
-    "title": "Story piece",
-    "meta": "TODO: piece title and year",
-    "wide": true,
-    "width": 1280,
-    "height": 1280,
-    "group": "Studio"
-  },
-  {
     "src": "images/art/meme7.jpg",
     "alt": "Character scene from the studio archive",
     "title": "Character scene",
@@ -787,16 +993,6 @@
     "wide": false,
     "width": 1280,
     "height": 959,
-    "group": "Studio"
-  },
-  {
-    "src": "images/art/meme8.jpg",
-    "alt": "Meme art from the studio archive",
-    "title": "Meme art",
-    "meta": "TODO: piece title and year",
-    "wide": false,
-    "width": 1280,
-    "height": 1280,
     "group": "Studio"
   },
   {
@@ -815,26 +1011,6 @@
     "title": "Community art",
     "meta": "TODO: piece title and year",
     "wide": true,
-    "width": 1280,
-    "height": 1280,
-    "group": "Studio"
-  },
-  {
-    "src": "images/art/meme11.jpg",
-    "alt": "Launch visual from the studio archive",
-    "title": "Launch visual",
-    "meta": "TODO: piece title and year",
-    "wide": false,
-    "width": 1280,
-    "height": 1280,
-    "group": "Studio"
-  },
-  {
-    "src": "images/art/meme12.jpg",
-    "alt": "Character art from the studio archive",
-    "title": "Character art",
-    "meta": "TODO: piece title and year",
-    "wide": false,
     "width": 1280,
     "height": 1280,
     "group": "Studio"
@@ -1222,15 +1398,17 @@
     "source": "ANTIWORK/meme5.webp"
   },
   {
-    "src": "images/art/display/83ac8cb8e936.jpg",
-    "alt": "$CWAT \u2014 cwat banner. Artwork file from the cwat-site repository.",
-    "title": "$CWAT \u2014 cwat banner",
+    "src": "images/art/display/cwat-lagoon.jpg",
+    "alt": "Wide banner of a white cat sitting in a blue lagoon beside CWAT lettering",
+    "title": "$CWAT banner",
     "meta": "From cwat-site/assets/cwat-banner.jpg",
     "group": "$CWAT",
-    "width": 1280,
-    "height": 426,
-    "original": "images/art/originals/cwat-site/cwat-banner.jpg",
-    "source": "cwat-site/assets/cwat-banner.jpg"
+    "width": 1800,
+    "height": 600,
+    "original": "images/art/originals/commissions/cwat-lagoon.png",
+    "source": "cwat-site/assets/cwat-banner.jpg",
+    "wide": true,
+    "feature": true
   },
   {
     "src": "images/art/display/2c8459fdbca2.jpg",
@@ -2432,15 +2610,17 @@
     "source": "RTM-WEBSITE/meme13.webp"
   },
   {
-    "src": "images/art/display/7a0d8a0ea308.jpg",
-    "alt": "Return to Memes meme 14. Artwork file from the RTM-WEBSITE repository.",
-    "title": "Return to Memes meme 14",
+    "src": "images/art/display/pepe-return-to-memes.jpg",
+    "alt": "Pepe on a stone throne labeled RETURN TO MEMES, with Clippy holding a crown and a laughing cat",
+    "title": "Return to Memes",
     "meta": "From RTM-WEBSITE/meme14.webp",
     "group": "Return to Memes",
-    "width": 1400,
-    "height": 1400,
-    "original": "images/art/originals/RTM-WEBSITE/meme14.webp",
-    "source": "RTM-WEBSITE/meme14.webp"
+    "width": 1800,
+    "height": 1800,
+    "original": "images/art/originals/commissions/pepe-return-to-memes.png",
+    "source": "RTM-WEBSITE/meme14.webp",
+    "wide": false,
+    "feature": true
   },
   {
     "src": "images/art/display/a3a6b9f3c870.jpg",
